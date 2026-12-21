@@ -1,0 +1,703 @@
+split,row_index,en_original,fr_reference,perturbation,family,en_perturbed
+short,0,Hi.,Salut!,original,none,Hi.
+short,0,Hi.,Salut!,realistic_typos,word_level,Hi.
+short,0,Hi.,Salut!,typos,word_level,Hi.
+short,0,Hi.,Salut!,confusable_words,word_level,Hi.
+short,0,Hi.,Salut!,punctuation_drop,word_level,hi
+short,0,Hi.,Salut!,disemvowel,character,H.
+short,0,Hi.,Salut!,paraphrasing,paraphrasing,Hello.
+short,1,Run!,Cours !,original,none,Run!
+short,1,Run!,Cours !,realistic_typos,word_level,Run!
+short,1,Run!,Cours !,typos,word_level,Run!
+short,1,Run!,Cours !,confusable_words,word_level,Run!
+short,1,Run!,Cours !,punctuation_drop,word_level,run
+short,1,Run!,Cours !,disemvowel,character,Rn!
+short,1,Run!,Cours !,paraphrasing,paraphrasing,Run!
+short,2,Run!,Courez !,original,none,Run!
+short,2,Run!,Courez !,realistic_typos,word_level,Run!
+short,2,Run!,Courez !,typos,word_level,Run!
+short,2,Run!,Courez !,confusable_words,word_level,Run!
+short,2,Run!,Courez !,punctuation_drop,word_level,run
+short,2,Run!,Courez !,disemvowel,character,Rn!
+short,2,Run!,Courez !,paraphrasing,paraphrasing,Run!
+short,3,Who?,Qui ?,original,none,Who?
+short,3,Who?,Qui ?,realistic_typos,word_level,Who?
+short,3,Who?,Qui ?,typos,word_level,Who?
+short,3,Who?,Qui ?,confusable_words,word_level,Who?
+short,3,Who?,Qui ?,punctuation_drop,word_level,who
+short,3,Who?,Qui ?,disemvowel,character,Wh?
+short,3,Who?,Qui ?,paraphrasing,paraphrasing,Specify the individual or entity in question.
+short,4,Wow!,Ça alors !,original,none,Wow!
+short,4,Wow!,Ça alors !,realistic_typos,word_level,Wow!
+short,4,Wow!,Ça alors !,typos,word_level,Wow!
+short,4,Wow!,Ça alors !,confusable_words,word_level,Wow!
+short,4,Wow!,Ça alors !,punctuation_drop,word_level,wow
+short,4,Wow!,Ça alors !,disemvowel,character,Ww!
+short,4,Wow!,Ça alors !,paraphrasing,paraphrasing,Wow!
+short,5,Fire!,Au feu !,original,none,Fire!
+short,5,Fire!,Au feu !,realistic_typos,word_level,Fire!
+short,5,Fire!,Au feu !,typos,word_level,Fire!
+short,5,Fire!,Au feu !,confusable_words,word_level,Fire!
+short,5,Fire!,Au feu !,punctuation_drop,word_level,fire
+short,5,Fire!,Au feu !,disemvowel,character,Fre!
+short,5,Fire!,Au feu !,paraphrasing,paraphrasing,Fire!
+short,6,Help!,À l'aide !,original,none,Help!
+short,6,Help!,À l'aide !,realistic_typos,word_level,Help!
+short,6,Help!,À l'aide !,typos,word_level,Help!
+short,6,Help!,À l'aide !,confusable_words,word_level,Help!
+short,6,Help!,À l'aide !,punctuation_drop,word_level,help
+short,6,Help!,À l'aide !,disemvowel,character,Hlp!
+short,6,Help!,À l'aide !,paraphrasing,paraphrasing,Please assist!
+short,7,Jump.,Saute.,original,none,Jump.
+short,7,Jump.,Saute.,realistic_typos,word_level,Jump.
+short,7,Jump.,Saute.,typos,word_level,Jump.
+short,7,Jump.,Saute.,confusable_words,word_level,Jump.
+short,7,Jump.,Saute.,punctuation_drop,word_level,jump
+short,7,Jump.,Saute.,disemvowel,character,Jmp.
+short,7,Jump.,Saute.,paraphrasing,paraphrasing,Leap.
+short,8,Stop!,Ça suffit !,original,none,Stop!
+short,8,Stop!,Ça suffit !,realistic_typos,word_level,Stop!
+short,8,Stop!,Ça suffit !,typos,word_level,Stop!
+short,8,Stop!,Ça suffit !,confusable_words,word_level,Stop!
+short,8,Stop!,Ça suffit !,punctuation_drop,word_level,stop
+short,8,Stop!,Ça suffit !,disemvowel,character,Stp!
+short,8,Stop!,Ça suffit !,paraphrasing,paraphrasing,Halt!
+short,9,Stop!,Stop !,original,none,Stop!
+short,9,Stop!,Stop !,realistic_typos,word_level,Stop!
+short,9,Stop!,Stop !,typos,word_level,Stop!
+short,9,Stop!,Stop !,confusable_words,word_level,Stop!
+short,9,Stop!,Stop !,punctuation_drop,word_level,stop
+short,9,Stop!,Stop !,disemvowel,character,Stp!
+short,9,Stop!,Stop !,paraphrasing,paraphrasing,Hold on!
+short,10,Stop!,Arrête-toi !,original,none,Stop!
+short,10,Stop!,Arrête-toi !,realistic_typos,word_level,Stop!
+short,10,Stop!,Arrête-toi !,typos,word_level,Stop!
+short,10,Stop!,Arrête-toi !,confusable_words,word_level,Stop!
+short,10,Stop!,Arrête-toi !,punctuation_drop,word_level,stop
+short,10,Stop!,Arrête-toi !,disemvowel,character,Stp!
+short,10,Stop!,Arrête-toi !,paraphrasing,paraphrasing,Hold on!
+short,11,Wait!,Attends !,original,none,Wait!
+short,11,Wait!,Attends !,realistic_typos,word_level,Wait!
+short,11,Wait!,Attends !,typos,word_level,Wait!
+short,11,Wait!,Attends !,confusable_words,word_level,Wait!
+short,11,Wait!,Attends !,punctuation_drop,word_level,wait
+short,11,Wait!,Attends !,disemvowel,character,Wit!
+short,11,Wait!,Attends !,paraphrasing,paraphrasing,Hold on!
+short,12,Wait!,Attendez !,original,none,Wait!
+short,12,Wait!,Attendez !,realistic_typos,word_level,Wait!
+short,12,Wait!,Attendez !,typos,word_level,Wait!
+short,12,Wait!,Attendez !,confusable_words,word_level,Wait!
+short,12,Wait!,Attendez !,punctuation_drop,word_level,wait
+short,12,Wait!,Attendez !,disemvowel,character,Wit!
+short,12,Wait!,Attendez !,paraphrasing,paraphrasing,Hold on!
+short,13,Go on.,Poursuis.,original,none,Go on.
+short,13,Go on.,Poursuis.,realistic_typos,word_level,Go on.
+short,13,Go on.,Poursuis.,typos,word_level,Go on.
+short,13,Go on.,Poursuis.,confusable_words,word_level,Go on.
+short,13,Go on.,Poursuis.,punctuation_drop,word_level,go on
+short,13,Go on.,Poursuis.,disemvowel,character,G on.
+short,13,Go on.,Poursuis.,paraphrasing,paraphrasing,Alright.
+short,14,Go on.,Continuez.,original,none,Go on.
+short,14,Go on.,Continuez.,realistic_typos,word_level,Go on.
+short,14,Go on.,Continuez.,typos,word_level,Go on.
+short,14,Go on.,Continuez.,confusable_words,word_level,Go on.
+short,14,Go on.,Continuez.,punctuation_drop,word_level,go on
+short,14,Go on.,Continuez.,disemvowel,character,G on.
+short,14,Go on.,Continuez.,paraphrasing,paraphrasing,Sure thing.
+short,15,Go on.,Poursuivez.,original,none,Go on.
+short,15,Go on.,Poursuivez.,realistic_typos,word_level,Go on.
+short,15,Go on.,Poursuivez.,typos,word_level,Go on.
+short,15,Go on.,Poursuivez.,confusable_words,word_level,Go on.
+short,15,Go on.,Poursuivez.,punctuation_drop,word_level,go on
+short,15,Go on.,Poursuivez.,disemvowel,character,G on.
+short,15,Go on.,Poursuivez.,paraphrasing,paraphrasing,Alright.
+short,16,Hello!,Bonjour !,original,none,Hello!
+short,16,Hello!,Bonjour !,realistic_typos,word_level,Hello!
+short,16,Hello!,Bonjour !,typos,word_level,Hello!
+short,16,Hello!,Bonjour !,confusable_words,word_level,Hello!
+short,16,Hello!,Bonjour !,punctuation_drop,word_level,hello
+short,16,Hello!,Bonjour !,disemvowel,character,Hllo!
+short,16,Hello!,Bonjour !,paraphrasing,paraphrasing,Hi there!
+short,17,Hello!,Salut !,original,none,Hello!
+short,17,Hello!,Salut !,realistic_typos,word_level,Hello!
+short,17,Hello!,Salut !,typos,word_level,Hello!
+short,17,Hello!,Salut !,confusable_words,word_level,Hello!
+short,17,Hello!,Salut !,punctuation_drop,word_level,hello
+short,17,Hello!,Salut !,disemvowel,character,Hllo!
+short,17,Hello!,Salut !,paraphrasing,paraphrasing,Hi there!
+short,18,I see.,Je comprends.,original,none,I see.
+short,18,I see.,Je comprends.,realistic_typos,word_level,I see.
+short,18,I see.,Je comprends.,typos,word_level,I see.
+short,18,I see.,Je comprends.,confusable_words,word_level,I see.
+short,18,I see.,Je comprends.,punctuation_drop,word_level,i see
+short,18,I see.,Je comprends.,disemvowel,character, se.
+short,18,I see.,Je comprends.,paraphrasing,paraphrasing,I comprehend.
+short,19,I try.,J'essaye.,original,none,I try.
+short,19,I try.,J'essaye.,realistic_typos,word_level,I try.
+short,19,I try.,J'essaye.,typos,word_level,I try.
+short,19,I try.,J'essaye.,confusable_words,word_level,I try.
+short,19,I try.,J'essaye.,punctuation_drop,word_level,i try
+short,19,I try.,J'essaye.,disemvowel,character, try.
+short,19,I try.,J'essaye.,paraphrasing,paraphrasing,I attempt.
+short,20,I won!,J'ai gagné !,original,none,I won!
+short,20,I won!,J'ai gagné !,realistic_typos,word_level,I won!
+short,20,I won!,J'ai gagné !,typos,word_level,I won!
+short,20,I won!,J'ai gagné !,confusable_words,word_level,I won!
+short,20,I won!,J'ai gagné !,punctuation_drop,word_level,i won
+short,20,I won!,J'ai gagné !,disemvowel,character, won!
+short,20,I won!,J'ai gagné !,paraphrasing,paraphrasing,I triumphed!
+short,21,I won!,Je l'ai emporté !,original,none,I won!
+short,21,I won!,Je l'ai emporté !,realistic_typos,word_level,I won!
+short,21,I won!,Je l'ai emporté !,typos,word_level,I won!
+short,21,I won!,Je l'ai emporté !,confusable_words,word_level,I won!
+short,21,I won!,Je l'ai emporté !,punctuation_drop,word_level,i won
+short,21,I won!,Je l'ai emporté !,disemvowel,character, won!
+short,21,I won!,Je l'ai emporté !,paraphrasing,paraphrasing,I triumphed!
+short,22,I won.,J’ai gagné.,original,none,I won.
+short,22,I won.,J’ai gagné.,realistic_typos,word_level,I won.
+short,22,I won.,J’ai gagné.,typos,word_level,I won.
+short,22,I won.,J’ai gagné.,confusable_words,word_level,I won.
+short,22,I won.,J’ai gagné.,punctuation_drop,word_level,i won
+short,22,I won.,J’ai gagné.,disemvowel,character, won.
+short,22,I won.,J’ai gagné.,paraphrasing,paraphrasing,I triumphed.
+short,23,Oh no!,Oh non !,original,none,Oh no!
+short,23,Oh no!,Oh non !,realistic_typos,word_level,Oh no!
+short,23,Oh no!,Oh non !,typos,word_level,Oh no!
+short,23,Oh no!,Oh non !,confusable_words,word_level,Oh no!
+short,23,Oh no!,Oh non !,punctuation_drop,word_level,oh no
+short,23,Oh no!,Oh non !,disemvowel,character,h no!
+short,23,Oh no!,Oh non !,paraphrasing,paraphrasing,Oh no!
+short,24,Attack!,Attaque !,original,none,Attack!
+short,24,Attack!,Attaque !,realistic_typos,word_level,Attack!
+short,24,Attack!,Attaque !,typos,word_level,Attack!
+short,24,Attack!,Attaque !,confusable_words,word_level,Attack!
+short,24,Attack!,Attaque !,punctuation_drop,word_level,attack
+short,24,Attack!,Attaque !,disemvowel,character,ttack!
+short,24,Attack!,Attaque !,paraphrasing,paraphrasing,Attack!
+short,25,Attack!,Attaquez !,original,none,Attack!
+short,25,Attack!,Attaquez !,realistic_typos,word_level,Attack!
+short,25,Attack!,Attaquez !,typos,word_level,Attack!
+short,25,Attack!,Attaquez !,confusable_words,word_level,Attack!
+short,25,Attack!,Attaquez !,punctuation_drop,word_level,attack
+short,25,Attack!,Attaquez !,disemvowel,character,ttack!
+short,25,Attack!,Attaquez !,paraphrasing,paraphrasing,Attack!
+short,26,Cheers!,Santé !,original,none,Cheers!
+short,26,Cheers!,Santé !,realistic_typos,word_level,Cheers!
+short,26,Cheers!,Santé !,typos,word_level,Cheers!
+short,26,Cheers!,Santé !,confusable_words,word_level,Cheers!
+short,26,Cheers!,Santé !,punctuation_drop,word_level,cheers
+short,26,Cheers!,Santé !,disemvowel,character,Chers!
+short,26,Cheers!,Santé !,paraphrasing,paraphrasing,Cheers!
+short,27,Cheers!,À votre santé !,original,none,Cheers!
+short,27,Cheers!,À votre santé !,realistic_typos,word_level,Cheers!
+short,27,Cheers!,À votre santé !,typos,word_level,Cheers!
+short,27,Cheers!,À votre santé !,confusable_words,word_level,Cheers!
+short,27,Cheers!,À votre santé !,punctuation_drop,word_level,cheers
+short,27,Cheers!,À votre santé !,disemvowel,character,Chers!
+short,27,Cheers!,À votre santé !,paraphrasing,paraphrasing,Cheers!
+short,28,Cheers!,Merci !,original,none,Cheers!
+short,28,Cheers!,Merci !,realistic_typos,word_level,Cheers!
+short,28,Cheers!,Merci !,typos,word_level,Cheers!
+short,28,Cheers!,Merci !,confusable_words,word_level,Cheers!
+short,28,Cheers!,Merci !,punctuation_drop,word_level,cheers
+short,28,Cheers!,Merci !,disemvowel,character,Chers!
+short,28,Cheers!,Merci !,paraphrasing,paraphrasing,"Here's a rephrased version of the sentence:
+
+Greetings!"
+short,29,Cheers!,Tchin-tchin !,original,none,Cheers!
+short,29,Cheers!,Tchin-tchin !,realistic_typos,word_level,Cheers!
+short,29,Cheers!,Tchin-tchin !,typos,word_level,Cheers!
+short,29,Cheers!,Tchin-tchin !,confusable_words,word_level,Cheers!
+short,29,Cheers!,Tchin-tchin !,punctuation_drop,word_level,cheers
+short,29,Cheers!,Tchin-tchin !,disemvowel,character,Chers!
+short,29,Cheers!,Tchin-tchin !,paraphrasing,paraphrasing,Cheers!
+short,30,Get up.,Lève-toi.,original,none,Get up.
+short,30,Get up.,Lève-toi.,realistic_typos,word_level,Getup.
+short,30,Get up.,Lève-toi.,typos,word_level,Get up.
+short,30,Get up.,Lève-toi.,confusable_words,word_level,Get up.
+short,30,Get up.,Lève-toi.,punctuation_drop,word_level,get up
+short,30,Get up.,Lève-toi.,disemvowel,character,Gt up.
+short,30,Get up.,Lève-toi.,paraphrasing,paraphrasing,Wake up.
+short,31,Go now.,"Va, maintenant.",original,none,Go now.
+short,31,Go now.,"Va, maintenant.",realistic_typos,word_level,Go now.
+short,31,Go now.,"Va, maintenant.",typos,word_level,Go now.
+short,31,Go now.,"Va, maintenant.",confusable_words,word_level,Go now.
+short,31,Go now.,"Va, maintenant.",punctuation_drop,word_level,go now
+short,31,Go now.,"Va, maintenant.",disemvowel,character,G now.
+short,31,Go now.,"Va, maintenant.",paraphrasing,paraphrasing,Make haste.
+short,32,Go now.,Allez-y maintenant.,original,none,Go now.
+short,32,Go now.,Allez-y maintenant.,realistic_typos,word_level,Go now.
+short,32,Go now.,Allez-y maintenant.,typos,word_level,Go now.
+short,32,Go now.,Allez-y maintenant.,confusable_words,word_level,Go now.
+short,32,Go now.,Allez-y maintenant.,punctuation_drop,word_level,go now
+short,32,Go now.,Allez-y maintenant.,disemvowel,character,G now.
+short,32,Go now.,Allez-y maintenant.,paraphrasing,paraphrasing,Make haste.
+short,33,Go now.,Vas-y maintenant.,original,none,Go now.
+short,33,Go now.,Vas-y maintenant.,realistic_typos,word_level,Go now.
+short,33,Go now.,Vas-y maintenant.,typos,word_level,Go now.
+short,33,Go now.,Vas-y maintenant.,confusable_words,word_level,Go now.
+short,33,Go now.,Vas-y maintenant.,punctuation_drop,word_level,go now
+short,33,Go now.,Vas-y maintenant.,disemvowel,character,G now.
+short,33,Go now.,Vas-y maintenant.,paraphrasing,paraphrasing,Make haste.
+short,34,Got it!,J'ai pigé !,original,none,Got it!
+short,34,Got it!,J'ai pigé !,realistic_typos,word_level,Gotit!
+short,34,Got it!,J'ai pigé !,typos,word_level,Got it!
+short,34,Got it!,J'ai pigé !,confusable_words,word_level,Got it!
+short,34,Got it!,J'ai pigé !,punctuation_drop,word_level,got it
+short,34,Got it!,J'ai pigé !,disemvowel,character,Gt it!
+short,34,Got it!,J'ai pigé !,paraphrasing,paraphrasing,Understood!
+short,35,Got it!,Compris !,original,none,Got it!
+short,35,Got it!,Compris !,realistic_typos,word_level,Gotit!
+short,35,Got it!,Compris !,typos,word_level,Got it!
+short,35,Got it!,Compris !,confusable_words,word_level,Got it!
+short,35,Got it!,Compris !,punctuation_drop,word_level,got it
+short,35,Got it!,Compris !,disemvowel,character,Gt it!
+short,35,Got it!,Compris !,paraphrasing,paraphrasing,Understood!
+short,36,Got it?,Pigé ?,original,none,Got it?
+short,36,Got it?,Pigé ?,realistic_typos,word_level,Gotit?
+short,36,Got it?,Pigé ?,typos,word_level,Got it?
+short,36,Got it?,Pigé ?,confusable_words,word_level,Got it?
+short,36,Got it?,Pigé ?,punctuation_drop,word_level,got it
+short,36,Got it?,Pigé ?,disemvowel,character,Gt it?
+short,36,Got it?,Pigé ?,paraphrasing,paraphrasing,Understood?
+short,37,Got it?,Compris ?,original,none,Got it?
+short,37,Got it?,Compris ?,realistic_typos,word_level,Gotit?
+short,37,Got it?,Compris ?,typos,word_level,Got it?
+short,37,Got it?,Compris ?,confusable_words,word_level,Got it?
+short,37,Got it?,Compris ?,punctuation_drop,word_level,got it
+short,37,Got it?,Compris ?,disemvowel,character,Gt it?
+short,37,Got it?,Compris ?,paraphrasing,paraphrasing,Understood?
+short,38,Got it?,T'as capté ?,original,none,Got it?
+short,38,Got it?,T'as capté ?,realistic_typos,word_level,Gotit?
+short,38,Got it?,T'as capté ?,typos,word_level,Got it?
+short,38,Got it?,T'as capté ?,confusable_words,word_level,Got it?
+short,38,Got it?,T'as capté ?,punctuation_drop,word_level,got it
+short,38,Got it?,T'as capté ?,disemvowel,character,Gt it?
+short,38,Got it?,T'as capté ?,paraphrasing,paraphrasing,Understood?
+short,39,Hop in.,Monte.,original,none,Hop in.
+short,39,Hop in.,Monte.,realistic_typos,word_level,Hopin.
+short,39,Hop in.,Monte.,typos,word_level,Hop in.
+short,39,Hop in.,Monte.,confusable_words,word_level,Hop in.
+short,39,Hop in.,Monte.,punctuation_drop,word_level,hop in
+short,39,Hop in.,Monte.,disemvowel,character,Hp in.
+short,39,Hop in.,Monte.,paraphrasing,paraphrasing,Get in.
+short,40,Hop in.,Montez.,original,none,Hop in.
+short,40,Hop in.,Montez.,realistic_typos,word_level,Hopin.
+short,40,Hop in.,Montez.,typos,word_level,Hop in.
+short,40,Hop in.,Montez.,confusable_words,word_level,Hop in.
+short,40,Hop in.,Montez.,punctuation_drop,word_level,hop in
+short,40,Hop in.,Montez.,disemvowel,character,Hp in.
+short,40,Hop in.,Montez.,paraphrasing,paraphrasing,Get in.
+short,41,Hug me.,Serre-moi dans tes bras !,original,none,Hug me.
+short,41,Hug me.,Serre-moi dans tes bras !,realistic_typos,word_level,Hugme.
+short,41,Hug me.,Serre-moi dans tes bras !,typos,word_level,Hug me.
+short,41,Hug me.,Serre-moi dans tes bras !,confusable_words,word_level,Hug me.
+short,41,Hug me.,Serre-moi dans tes bras !,punctuation_drop,word_level,hug me
+short,41,Hug me.,Serre-moi dans tes bras !,disemvowel,character,Hg me.
+short,41,Hug me.,Serre-moi dans tes bras !,paraphrasing,paraphrasing,Hug me.
+short,42,Hug me.,Serrez-moi dans vos bras !,original,none,Hug me.
+short,42,Hug me.,Serrez-moi dans vos bras !,realistic_typos,word_level,Hugme.
+short,42,Hug me.,Serrez-moi dans vos bras !,typos,word_level,Hug me.
+short,42,Hug me.,Serrez-moi dans vos bras !,confusable_words,word_level,Hug me.
+short,42,Hug me.,Serrez-moi dans vos bras !,punctuation_drop,word_level,hug me
+short,42,Hug me.,Serrez-moi dans vos bras !,disemvowel,character,Hg me.
+short,42,Hug me.,Serrez-moi dans vos bras !,paraphrasing,paraphrasing,Hug me.
+short,43,I fell.,Je suis tombée.,original,none,I fell.
+short,43,I fell.,Je suis tombée.,realistic_typos,word_level,I fell.
+short,43,I fell.,Je suis tombée.,typos,word_level,I fell.
+short,43,I fell.,Je suis tombée.,confusable_words,word_level,I fell.
+short,43,I fell.,Je suis tombée.,punctuation_drop,word_level,i fell
+short,43,I fell.,Je suis tombée.,disemvowel,character, fell.
+short,43,I fell.,Je suis tombée.,paraphrasing,paraphrasing,I stumbled.
+short,44,I fell.,Je suis tombé.,original,none,I fell.
+short,44,I fell.,Je suis tombé.,realistic_typos,word_level,I fell.
+short,44,I fell.,Je suis tombé.,typos,word_level,I fell.
+short,44,I fell.,Je suis tombé.,confusable_words,word_level,I fell.
+short,44,I fell.,Je suis tombé.,punctuation_drop,word_level,i fell
+short,44,I fell.,Je suis tombé.,disemvowel,character, fell.
+short,44,I fell.,Je suis tombé.,paraphrasing,paraphrasing,I fell.
+short,45,I know.,Je sais.,original,none,I know.
+short,45,I know.,Je sais.,realistic_typos,word_level,I know.
+short,45,I know.,Je sais.,typos,word_level,I know.
+short,45,I know.,Je sais.,confusable_words,word_level,I know.
+short,45,I know.,Je sais.,punctuation_drop,word_level,i know
+short,45,I know.,Je sais.,disemvowel,character, know.
+short,45,I know.,Je sais.,paraphrasing,paraphrasing,I'm aware.
+short,46,I left.,Je suis parti.,original,none,I left.
+short,46,I left.,Je suis parti.,realistic_typos,word_level,I left.
+short,46,I left.,Je suis parti.,typos,word_level,I left.
+short,46,I left.,Je suis parti.,confusable_words,word_level,I left.
+short,46,I left.,Je suis parti.,punctuation_drop,word_level,i left
+short,46,I left.,Je suis parti.,disemvowel,character, left.
+short,46,I left.,Je suis parti.,paraphrasing,paraphrasing,I departed.
+short,47,I left.,Je suis partie.,original,none,I left.
+short,47,I left.,Je suis partie.,realistic_typos,word_level,I left.
+short,47,I left.,Je suis partie.,typos,word_level,I left.
+short,47,I left.,Je suis partie.,confusable_words,word_level,I left.
+short,47,I left.,Je suis partie.,punctuation_drop,word_level,i left
+short,47,I left.,Je suis partie.,disemvowel,character, left.
+short,47,I left.,Je suis partie.,paraphrasing,paraphrasing,I departed.
+short,48,I lied.,J'ai menti.,original,none,I lied.
+short,48,I lied.,J'ai menti.,realistic_typos,word_level,I lied.
+short,48,I lied.,J'ai menti.,typos,word_level,I lied.
+short,48,I lied.,J'ai menti.,confusable_words,word_level,I lied.
+short,48,I lied.,J'ai menti.,punctuation_drop,word_level,i lied
+short,48,I lied.,J'ai menti.,disemvowel,character, led.
+short,48,I lied.,J'ai menti.,paraphrasing,paraphrasing,I deceived you.
+short,49,I lost.,J'ai perdu.,original,none,I lost.
+short,49,I lost.,J'ai perdu.,realistic_typos,word_level,I lost.
+short,49,I lost.,J'ai perdu.,typos,word_level,I lost.
+short,49,I lost.,J'ai perdu.,confusable_words,word_level,I lost.
+short,49,I lost.,J'ai perdu.,punctuation_drop,word_level,i lost
+short,49,I lost.,J'ai perdu.,disemvowel,character, lost.
+short,49,I lost.,J'ai perdu.,paraphrasing,paraphrasing,I failed.
+short,50,I paid.,J’ai payé.,original,none,I paid.
+short,50,I paid.,J’ai payé.,realistic_typos,word_level,I paid.
+short,50,I paid.,J’ai payé.,typos,word_level,I paid.
+short,50,I paid.,J’ai payé.,confusable_words,word_level,I paid.
+short,50,I paid.,J’ai payé.,punctuation_drop,word_level,i paid
+short,50,I paid.,J’ai payé.,disemvowel,character, pid.
+short,50,I paid.,J’ai payé.,paraphrasing,paraphrasing,I made the payment.
+short,51,I'm 19.,J'ai 19 ans.,original,none,I'm 19.
+short,51,I'm 19.,J'ai 19 ans.,realistic_typos,word_level,I'm 19.
+short,51,I'm 19.,J'ai 19 ans.,typos,word_level,I'm 19.
+short,51,I'm 19.,J'ai 19 ans.,confusable_words,word_level,I'm 19.
+short,51,I'm 19.,J'ai 19 ans.,punctuation_drop,word_level,i'm 19
+short,51,I'm 19.,J'ai 19 ans.,disemvowel,character,'m 19.
+short,51,I'm 19.,J'ai 19 ans.,paraphrasing,paraphrasing,I am nineteen years old.
+short,52,I'm OK.,Je vais bien.,original,none,I'm OK.
+short,52,I'm OK.,Je vais bien.,realistic_typos,word_level,I'm OK.
+short,52,I'm OK.,Je vais bien.,typos,word_level,I'm OK.
+short,52,I'm OK.,Je vais bien.,confusable_words,word_level,I'm OK.
+short,52,I'm OK.,Je vais bien.,punctuation_drop,word_level,i'm OK
+short,52,I'm OK.,Je vais bien.,disemvowel,character,'m OK.
+short,52,I'm OK.,Je vais bien.,paraphrasing,paraphrasing,I am well.
+short,53,I'm OK.,Ça va.,original,none,I'm OK.
+short,53,I'm OK.,Ça va.,realistic_typos,word_level,I'm OK.
+short,53,I'm OK.,Ça va.,typos,word_level,I'm OK.
+short,53,I'm OK.,Ça va.,confusable_words,word_level,I'm OK.
+short,53,I'm OK.,Ça va.,punctuation_drop,word_level,i'm OK
+short,53,I'm OK.,Ça va.,disemvowel,character,'m OK.
+short,53,I'm OK.,Ça va.,paraphrasing,paraphrasing,I am fine.
+short,54,Listen.,Écoutez !,original,none,Listen.
+short,54,Listen.,Écoutez !,realistic_typos,word_level,Listen.
+short,54,Listen.,Écoutez !,typos,word_level,Listen.
+short,54,Listen.,Écoutez !,confusable_words,word_level,Listen.
+short,54,Listen.,Écoutez !,punctuation_drop,word_level,listen
+short,54,Listen.,Écoutez !,disemvowel,character,Lsten.
+short,54,Listen.,Écoutez !,paraphrasing,paraphrasing,Listen.
+short,55,No way!,C'est pas possible !,original,none,No way!
+short,55,No way!,C'est pas possible !,realistic_typos,word_level,No way!
+short,55,No way!,C'est pas possible !,typos,word_level,No way!
+short,55,No way!,C'est pas possible !,confusable_words,word_level,No way!
+short,55,No way!,C'est pas possible !,punctuation_drop,word_level,no way
+short,55,No way!,C'est pas possible !,disemvowel,character,N way!
+short,55,No way!,C'est pas possible !,paraphrasing,paraphrasing,Absolutely not!
+short,56,No way!,Impossible !,original,none,No way!
+short,56,No way!,Impossible !,realistic_typos,word_level,No way!
+short,56,No way!,Impossible !,typos,word_level,No way!
+short,56,No way!,Impossible !,confusable_words,word_level,No way!
+short,56,No way!,Impossible !,punctuation_drop,word_level,no way
+short,56,No way!,Impossible !,disemvowel,character,N way!
+short,56,No way!,Impossible !,paraphrasing,paraphrasing,Absolutely not!
+short,57,No way!,En aucun cas.,original,none,No way!
+short,57,No way!,En aucun cas.,realistic_typos,word_level,No way!
+short,57,No way!,En aucun cas.,typos,word_level,No way!
+short,57,No way!,En aucun cas.,confusable_words,word_level,No way!
+short,57,No way!,En aucun cas.,punctuation_drop,word_level,no way
+short,57,No way!,En aucun cas.,disemvowel,character,N way!
+short,57,No way!,En aucun cas.,paraphrasing,paraphrasing,Absolutely not!
+short,58,No way!,Sans façons !,original,none,No way!
+short,58,No way!,Sans façons !,realistic_typos,word_level,No way!
+short,58,No way!,Sans façons !,typos,word_level,No way!
+short,58,No way!,Sans façons !,confusable_words,word_level,No way!
+short,58,No way!,Sans façons !,punctuation_drop,word_level,no way
+short,58,No way!,Sans façons !,disemvowel,character,N way!
+short,58,No way!,Sans façons !,paraphrasing,paraphrasing,Absolutely not!
+short,59,No way!,C'est hors de question !,original,none,No way!
+short,59,No way!,C'est hors de question !,realistic_typos,word_level,No way!
+short,59,No way!,C'est hors de question !,typos,word_level,No way!
+short,59,No way!,C'est hors de question !,confusable_words,word_level,No way!
+short,59,No way!,C'est hors de question !,punctuation_drop,word_level,no way
+short,59,No way!,C'est hors de question !,disemvowel,character,N way!
+short,59,No way!,C'est hors de question !,paraphrasing,paraphrasing,Absolutely not!
+short,60,No way!,Il n'en est pas question !,original,none,No way!
+short,60,No way!,Il n'en est pas question !,realistic_typos,word_level,No way!
+short,60,No way!,Il n'en est pas question !,typos,word_level,No way!
+short,60,No way!,Il n'en est pas question !,confusable_words,word_level,No way!
+short,60,No way!,Il n'en est pas question !,punctuation_drop,word_level,no way
+short,60,No way!,Il n'en est pas question !,disemvowel,character,N way!
+short,60,No way!,Il n'en est pas question !,paraphrasing,paraphrasing,Absolutely not!
+short,61,No way!,C'est exclu !,original,none,No way!
+short,61,No way!,C'est exclu !,realistic_typos,word_level,No way!
+short,61,No way!,C'est exclu !,typos,word_level,No way!
+short,61,No way!,C'est exclu !,confusable_words,word_level,No way!
+short,61,No way!,C'est exclu !,punctuation_drop,word_level,no way
+short,61,No way!,C'est exclu !,disemvowel,character,N way!
+short,61,No way!,C'est exclu !,paraphrasing,paraphrasing,Absolutely not!
+short,62,No way!,En aucune manière !,original,none,No way!
+short,62,No way!,En aucune manière !,realistic_typos,word_level,No way!
+short,62,No way!,En aucune manière !,typos,word_level,No way!
+short,62,No way!,En aucune manière !,confusable_words,word_level,No way!
+short,62,No way!,En aucune manière !,punctuation_drop,word_level,no way
+short,62,No way!,En aucune manière !,disemvowel,character,N way!
+short,62,No way!,En aucune manière !,paraphrasing,paraphrasing,Absolutely not!
+short,63,No way!,Hors de question !,original,none,No way!
+short,63,No way!,Hors de question !,realistic_typos,word_level,No way!
+short,63,No way!,Hors de question !,typos,word_level,No way!
+short,63,No way!,Hors de question !,confusable_words,word_level,No way!
+short,63,No way!,Hors de question !,punctuation_drop,word_level,no way
+short,63,No way!,Hors de question !,disemvowel,character,N way!
+short,63,No way!,Hors de question !,paraphrasing,paraphrasing,Absolutely not!
+short,64,Really?,Vraiment ?,original,none,Really?
+short,64,Really?,Vraiment ?,realistic_typos,word_level,Really?
+short,64,Really?,Vraiment ?,typos,word_level,Really?
+short,64,Really?,Vraiment ?,confusable_words,word_level,Really?
+short,64,Really?,Vraiment ?,punctuation_drop,word_level,really
+short,64,Really?,Vraiment ?,disemvowel,character,Rally?
+short,64,Really?,Vraiment ?,paraphrasing,paraphrasing,Really?
+short,65,Really?,Vrai ?,original,none,Really?
+short,65,Really?,Vrai ?,realistic_typos,word_level,Really?
+short,65,Really?,Vrai ?,typos,word_level,Really?
+short,65,Really?,Vrai ?,confusable_words,word_level,Really?
+short,65,Really?,Vrai ?,punctuation_drop,word_level,really
+short,65,Really?,Vrai ?,disemvowel,character,Rally?
+short,65,Really?,Vrai ?,paraphrasing,paraphrasing,Really?
+short,66,Really?,Ah bon ?,original,none,Really?
+short,66,Really?,Ah bon ?,realistic_typos,word_level,Really?
+short,66,Really?,Ah bon ?,typos,word_level,Really?
+short,66,Really?,Ah bon ?,confusable_words,word_level,Really?
+short,66,Really?,Ah bon ?,punctuation_drop,word_level,really
+short,66,Really?,Ah bon ?,disemvowel,character,Rally?
+short,66,Really?,Ah bon ?,paraphrasing,paraphrasing,Really?
+short,67,Thanks.,Merci !,original,none,Thanks.
+short,67,Thanks.,Merci !,realistic_typos,word_level,Thanks.
+short,67,Thanks.,Merci !,typos,word_level,Thanks.
+short,67,Thanks.,Merci !,confusable_words,word_level,Thanks.
+short,67,Thanks.,Merci !,punctuation_drop,word_level,thanks
+short,67,Thanks.,Merci !,disemvowel,character,Thnks.
+short,67,Thanks.,Merci !,paraphrasing,paraphrasing,You're welcome.
+short,68,We try.,On essaye.,original,none,We try.
+short,68,We try.,On essaye.,realistic_typos,word_level,We try.
+short,68,We try.,On essaye.,typos,word_level,We try.
+short,68,We try.,On essaye.,confusable_words,word_level,We try.
+short,68,We try.,On essaye.,punctuation_drop,word_level,we try
+short,68,We try.,On essaye.,disemvowel,character,W try.
+short,68,We try.,On essaye.,paraphrasing,paraphrasing,We attempt.
+short,69,We won.,Nous avons gagné.,original,none,We won.
+short,69,We won.,Nous avons gagné.,realistic_typos,word_level,We won.
+short,69,We won.,Nous avons gagné.,typos,word_level,We won.
+short,69,We won.,Nous avons gagné.,confusable_words,word_level,We won.
+short,69,We won.,Nous avons gagné.,punctuation_drop,word_level,we won
+short,69,We won.,Nous avons gagné.,disemvowel,character,W won.
+short,69,We won.,Nous avons gagné.,paraphrasing,paraphrasing,We triumphed.
+short,70,We won.,Nous gagnâmes.,original,none,We won.
+short,70,We won.,Nous gagnâmes.,realistic_typos,word_level,We won.
+short,70,We won.,Nous gagnâmes.,typos,word_level,We won.
+short,70,We won.,Nous gagnâmes.,confusable_words,word_level,We won.
+short,70,We won.,Nous gagnâmes.,punctuation_drop,word_level,we won
+short,70,We won.,Nous gagnâmes.,disemvowel,character,W won.
+short,70,We won.,Nous gagnâmes.,paraphrasing,paraphrasing,We triumphed.
+short,71,We won.,Nous l'avons emporté.,original,none,We won.
+short,71,We won.,Nous l'avons emporté.,realistic_typos,word_level,We won.
+short,71,We won.,Nous l'avons emporté.,typos,word_level,We won.
+short,71,We won.,Nous l'avons emporté.,confusable_words,word_level,We won.
+short,71,We won.,Nous l'avons emporté.,punctuation_drop,word_level,we won
+short,71,We won.,Nous l'avons emporté.,disemvowel,character,W won.
+short,71,We won.,Nous l'avons emporté.,paraphrasing,paraphrasing,We triumphed.
+short,72,We won.,Nous l'emportâmes.,original,none,We won.
+short,72,We won.,Nous l'emportâmes.,realistic_typos,word_level,We won.
+short,72,We won.,Nous l'emportâmes.,typos,word_level,We won.
+short,72,We won.,Nous l'emportâmes.,confusable_words,word_level,We won.
+short,72,We won.,Nous l'emportâmes.,punctuation_drop,word_level,we won
+short,72,We won.,Nous l'emportâmes.,disemvowel,character,W won.
+short,72,We won.,Nous l'emportâmes.,paraphrasing,paraphrasing,We triumphed.
+short,73,Ask Tom.,Demande à Tom.,original,none,Ask Tom.
+short,73,Ask Tom.,Demande à Tom.,realistic_typos,word_level,AskTom.
+short,73,Ask Tom.,Demande à Tom.,typos,word_level,Ask Tom.
+short,73,Ask Tom.,Demande à Tom.,confusable_words,word_level,Ask Tom.
+short,73,Ask Tom.,Demande à Tom.,punctuation_drop,word_level,ask Tom
+short,73,Ask Tom.,Demande à Tom.,disemvowel,character,sk Tom.
+short,73,Ask Tom.,Demande à Tom.,paraphrasing,paraphrasing,Contact Tom.
+short,74,Awesome!,Fantastique !,original,none,Awesome!
+short,74,Awesome!,Fantastique !,realistic_typos,word_level,Awesome!
+short,74,Awesome!,Fantastique !,typos,word_level,Awesome!
+short,74,Awesome!,Fantastique !,confusable_words,word_level,Awesome!
+short,74,Awesome!,Fantastique !,punctuation_drop,word_level,awesome
+short,74,Awesome!,Fantastique !,disemvowel,character,wsome!
+short,74,Awesome!,Fantastique !,paraphrasing,paraphrasing,Great job!
+short,75,Be calm.,Sois calme !,original,none,Be calm.
+short,75,Be calm.,Sois calme !,realistic_typos,word_level,Be calm.
+short,75,Be calm.,Sois calme !,typos,word_level,Be calm.
+short,75,Be calm.,Sois calme !,confusable_words,word_level,Be calm.
+short,75,Be calm.,Sois calme !,punctuation_drop,word_level,be calm
+short,75,Be calm.,Sois calme !,disemvowel,character,B calm.
+short,75,Be calm.,Sois calme !,paraphrasing,paraphrasing,Stay composed.
+short,76,Be calm.,Soyez calme !,original,none,Be calm.
+short,76,Be calm.,Soyez calme !,realistic_typos,word_level,Be calm.
+short,76,Be calm.,Soyez calme !,typos,word_level,Be calm.
+short,76,Be calm.,Soyez calme !,confusable_words,word_level,Be calm.
+short,76,Be calm.,Soyez calme !,punctuation_drop,word_level,be calm
+short,76,Be calm.,Soyez calme !,disemvowel,character,B calm.
+short,76,Be calm.,Soyez calme !,paraphrasing,paraphrasing,Take a deep breath.
+short,77,Be calm.,Soyez calmes !,original,none,Be calm.
+short,77,Be calm.,Soyez calmes !,realistic_typos,word_level,Be calm.
+short,77,Be calm.,Soyez calmes !,typos,word_level,Be calm.
+short,77,Be calm.,Soyez calmes !,confusable_words,word_level,Be calm.
+short,77,Be calm.,Soyez calmes !,punctuation_drop,word_level,be calm
+short,77,Be calm.,Soyez calmes !,disemvowel,character,B calm.
+short,77,Be calm.,Soyez calmes !,paraphrasing,paraphrasing,Proceed with composure.
+short,78,Be cool.,Sois détendu !,original,none,Be cool.
+short,78,Be cool.,Sois détendu !,realistic_typos,word_level,Be cool.
+short,78,Be cool.,Sois détendu !,typos,word_level,Be cool.
+short,78,Be cool.,Sois détendu !,confusable_words,word_level,Be cool.
+short,78,Be cool.,Sois détendu !,punctuation_drop,word_level,be cool
+short,78,Be cool.,Sois détendu !,disemvowel,character,B col.
+short,78,Be cool.,Sois détendu !,paraphrasing,paraphrasing,Be cool.
+short,79,Be fair.,Sois juste !,original,none,Be fair.
+short,79,Be fair.,Sois juste !,realistic_typos,word_level,Be fair.
+short,79,Be fair.,Sois juste !,typos,word_level,Be fair.
+short,79,Be fair.,Sois juste !,confusable_words,word_level,Be fair.
+short,79,Be fair.,Sois juste !,punctuation_drop,word_level,be fair
+short,79,Be fair.,Sois juste !,disemvowel,character,B fir.
+short,79,Be fair.,Sois juste !,paraphrasing,paraphrasing,Treat everyone fairly.
+short,80,Be fair.,Soyez juste !,original,none,Be fair.
+short,80,Be fair.,Soyez juste !,realistic_typos,word_level,Be fair.
+short,80,Be fair.,Soyez juste !,typos,word_level,Be fair.
+short,80,Be fair.,Soyez juste !,confusable_words,word_level,Be fair.
+short,80,Be fair.,Soyez juste !,punctuation_drop,word_level,be fair
+short,80,Be fair.,Soyez juste !,disemvowel,character,B fir.
+short,80,Be fair.,Soyez juste !,paraphrasing,paraphrasing,Treat everyone fairly.
+short,81,Be fair.,Soyez justes !,original,none,Be fair.
+short,81,Be fair.,Soyez justes !,realistic_typos,word_level,Be fair.
+short,81,Be fair.,Soyez justes !,typos,word_level,Be fair.
+short,81,Be fair.,Soyez justes !,confusable_words,word_level,Be fair.
+short,81,Be fair.,Soyez justes !,punctuation_drop,word_level,be fair
+short,81,Be fair.,Soyez justes !,disemvowel,character,B fir.
+short,81,Be fair.,Soyez justes !,paraphrasing,paraphrasing,Treat everyone equally.
+short,82,Be fair.,Sois équitable !,original,none,Be fair.
+short,82,Be fair.,Sois équitable !,realistic_typos,word_level,Be fair.
+short,82,Be fair.,Sois équitable !,typos,word_level,Be fair.
+short,82,Be fair.,Sois équitable !,confusable_words,word_level,Be fair.
+short,82,Be fair.,Sois équitable !,punctuation_drop,word_level,be fair
+short,82,Be fair.,Sois équitable !,disemvowel,character,B fir.
+short,82,Be fair.,Sois équitable !,paraphrasing,paraphrasing,Treat everyone equally.
+short,83,Be fair.,Soyez équitable !,original,none,Be fair.
+short,83,Be fair.,Soyez équitable !,realistic_typos,word_level,Be fair.
+short,83,Be fair.,Soyez équitable !,typos,word_level,Be fair.
+short,83,Be fair.,Soyez équitable !,confusable_words,word_level,Be fair.
+short,83,Be fair.,Soyez équitable !,punctuation_drop,word_level,be fair
+short,83,Be fair.,Soyez équitable !,disemvowel,character,B fir.
+short,83,Be fair.,Soyez équitable !,paraphrasing,paraphrasing,Treat everyone fairly.
+short,84,Be fair.,Soyez équitables !,original,none,Be fair.
+short,84,Be fair.,Soyez équitables !,realistic_typos,word_level,Be fair.
+short,84,Be fair.,Soyez équitables !,typos,word_level,Be fair.
+short,84,Be fair.,Soyez équitables !,confusable_words,word_level,Be fair.
+short,84,Be fair.,Soyez équitables !,punctuation_drop,word_level,be fair
+short,84,Be fair.,Soyez équitables !,disemvowel,character,B fir.
+short,84,Be fair.,Soyez équitables !,paraphrasing,paraphrasing,Treat everyone equally.
+short,85,Be kind.,Sois gentil.,original,none,Be kind.
+short,85,Be kind.,Sois gentil.,realistic_typos,word_level,Be kind.
+short,85,Be kind.,Sois gentil.,typos,word_level,Be kind.
+short,85,Be kind.,Sois gentil.,confusable_words,word_level,Be kind.
+short,85,Be kind.,Sois gentil.,punctuation_drop,word_level,be kind
+short,85,Be kind.,Sois gentil.,disemvowel,character,B kind.
+short,85,Be kind.,Sois gentil.,paraphrasing,paraphrasing,Show compassion.
+short,86,Be nice.,Sois gentil !,original,none,Be nice.
+short,86,Be nice.,Sois gentil !,realistic_typos,word_level,Be nice.
+short,86,Be nice.,Sois gentil !,typos,word_level,Be nice.
+short,86,Be nice.,Sois gentil !,confusable_words,word_level,Be nice.
+short,86,Be nice.,Sois gentil !,punctuation_drop,word_level,be nice
+short,86,Be nice.,Sois gentil !,disemvowel,character,B nce.
+short,86,Be nice.,Sois gentil !,paraphrasing,paraphrasing,Treat others with kindness.
+short,87,Be nice.,Sois gentille !,original,none,Be nice.
+short,87,Be nice.,Sois gentille !,realistic_typos,word_level,Be nice.
+short,87,Be nice.,Sois gentille !,typos,word_level,Be nice.
+short,87,Be nice.,Sois gentille !,confusable_words,word_level,Be nice.
+short,87,Be nice.,Sois gentille !,punctuation_drop,word_level,be nice
+short,87,Be nice.,Sois gentille !,disemvowel,character,B nce.
+short,87,Be nice.,Sois gentille !,paraphrasing,paraphrasing,Treat others with kindness.
+short,88,Be nice.,Soyez gentil !,original,none,Be nice.
+short,88,Be nice.,Soyez gentil !,realistic_typos,word_level,Be nice.
+short,88,Be nice.,Soyez gentil !,typos,word_level,Be nice.
+short,88,Be nice.,Soyez gentil !,confusable_words,word_level,Be nice.
+short,88,Be nice.,Soyez gentil !,punctuation_drop,word_level,be nice
+short,88,Be nice.,Soyez gentil !,disemvowel,character,B nce.
+short,88,Be nice.,Soyez gentil !,paraphrasing,paraphrasing,Treat others with kindness.
+short,89,Be nice.,Soyez gentille !,original,none,Be nice.
+short,89,Be nice.,Soyez gentille !,realistic_typos,word_level,Be nice.
+short,89,Be nice.,Soyez gentille !,typos,word_level,Be nice.
+short,89,Be nice.,Soyez gentille !,confusable_words,word_level,Be nice.
+short,89,Be nice.,Soyez gentille !,punctuation_drop,word_level,be nice
+short,89,Be nice.,Soyez gentille !,disemvowel,character,B nce.
+short,89,Be nice.,Soyez gentille !,paraphrasing,paraphrasing,Treat others with kindness.
+short,90,Be nice.,Soyez gentils !,original,none,Be nice.
+short,90,Be nice.,Soyez gentils !,realistic_typos,word_level,Be nice.
+short,90,Be nice.,Soyez gentils !,typos,word_level,Be nice.
+short,90,Be nice.,Soyez gentils !,confusable_words,word_level,Be nice.
+short,90,Be nice.,Soyez gentils !,punctuation_drop,word_level,be nice
+short,90,Be nice.,Soyez gentils !,disemvowel,character,B nce.
+short,90,Be nice.,Soyez gentils !,paraphrasing,paraphrasing,Treat others with kindness.
+short,91,Be nice.,Soyez gentilles !,original,none,Be nice.
+short,91,Be nice.,Soyez gentilles !,realistic_typos,word_level,Be nice.
+short,91,Be nice.,Soyez gentilles !,typos,word_level,Be nice.
+short,91,Be nice.,Soyez gentilles !,confusable_words,word_level,Be nice.
+short,91,Be nice.,Soyez gentilles !,punctuation_drop,word_level,be nice
+short,91,Be nice.,Soyez gentilles !,disemvowel,character,B nce.
+short,91,Be nice.,Soyez gentilles !,paraphrasing,paraphrasing,Treat others with kindness.
+short,92,Beat it.,Dégage !,original,none,Beat it.
+short,92,Beat it.,Dégage !,realistic_typos,word_level,Beatit.
+short,92,Beat it.,Dégage !,typos,word_level,BBBebbt it.
+short,92,Beat it.,Dégage !,confusable_words,word_level,Beat it.
+short,92,Beat it.,Dégage !,punctuation_drop,word_level,beat it
+short,92,Beat it.,Dégage !,disemvowel,character,Bt it.
+short,92,Beat it.,Dégage !,paraphrasing,paraphrasing,Make haste.
+short,93,Call me.,Appelle-moi !,original,none,Call me.
+short,93,Call me.,Appelle-moi !,realistic_typos,word_level,Callme.
+short,93,Call me.,Appelle-moi !,typos,word_level,CCCamml me.
+short,93,Call me.,Appelle-moi !,confusable_words,word_level,Call me.
+short,93,Call me.,Appelle-moi !,punctuation_drop,word_level,call me
+short,93,Call me.,Appelle-moi !,disemvowel,character,Cll me.
+short,93,Call me.,Appelle-moi !,paraphrasing,paraphrasing,Come to me.
+short,94,Call me.,Appellez-moi !,original,none,Call me.
+short,94,Call me.,Appellez-moi !,realistic_typos,word_level,Callme.
+short,94,Call me.,Appellez-moi !,typos,word_level,CCCamml me.
+short,94,Call me.,Appellez-moi !,confusable_words,word_level,Call me.
+short,94,Call me.,Appellez-moi !,punctuation_drop,word_level,call me
+short,94,Call me.,Appellez-moi !,disemvowel,character,Cll me.
+short,94,Call me.,Appellez-moi !,paraphrasing,paraphrasing,Reach out to me.
+short,95,Call us.,Appelle-nous !,original,none,Call us.
+short,95,Call us.,Appelle-nous !,realistic_typos,word_level,Callus.
+short,95,Call us.,Appelle-nous !,typos,word_level,CCCamml us.
+short,95,Call us.,Appelle-nous !,confusable_words,word_level,Call us.
+short,95,Call us.,Appelle-nous !,punctuation_drop,word_level,call us
+short,95,Call us.,Appelle-nous !,disemvowel,character,Cll us.
+short,95,Call us.,Appelle-nous !,paraphrasing,paraphrasing,Contact us.
+short,96,Call us.,Appelez-nous !,original,none,Call us.
+short,96,Call us.,Appelez-nous !,realistic_typos,word_level,Callus.
+short,96,Call us.,Appelez-nous !,typos,word_level,CCCamml us.
+short,96,Call us.,Appelez-nous !,confusable_words,word_level,Call us.
+short,96,Call us.,Appelez-nous !,punctuation_drop,word_level,call us
+short,96,Call us.,Appelez-nous !,disemvowel,character,Cll us.
+short,96,Call us.,Appelez-nous !,paraphrasing,paraphrasing,Contact us.
+short,97,Come in.,Entrez !,original,none,Come in.
+short,97,Come in.,Entrez !,realistic_typos,word_level,Comein.
+short,97,Come in.,Entrez !,typos,word_level,CCConne in.
+short,97,Come in.,Entrez !,confusable_words,word_level,Come in.
+short,97,Come in.,Entrez !,punctuation_drop,word_level,come in
+short,97,Come in.,Entrez !,disemvowel,character,Cm in.
+short,97,Come in.,Entrez !,paraphrasing,paraphrasing,Enter.
+short,98,Come in.,Entre.,original,none,Come in.
+short,98,Come in.,Entre.,realistic_typos,word_level,Comein.
+short,98,Come in.,Entre.,typos,word_level,CCConne in.
+short,98,Come in.,Entre.,confusable_words,word_level,Come in.
+short,98,Come in.,Entre.,punctuation_drop,word_level,come in
+short,98,Come in.,Entre.,disemvowel,character,Cm in.
+short,98,Come in.,Entre.,paraphrasing,paraphrasing,Enter.
+short,99,Come in.,Entre !,original,none,Come in.
+short,99,Come in.,Entre !,realistic_typos,word_level,Comein.
+short,99,Come in.,Entre !,typos,word_level,CCConne in.
+short,99,Come in.,Entre !,confusable_words,word_level,Come in.
+short,99,Come in.,Entre !,punctuation_drop,word_level,come in
+short,99,Come in.,Entre !,disemvowel,character,Cm in.
+short,99,Come in.,Entre !,paraphrasing,paraphrasing,Enter.

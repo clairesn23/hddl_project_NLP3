@@ -1,0 +1,703 @@
+split,row_index,en_original,fr_reference,perturbation,family,en_perturbed,y,y_prime,modifiee,bleu_y_yprime,bleu_ref,delta_bleu
+short,0,Hi.,Salut!,original,none,Hi.,Bonjour.,Bonjour.,False,1.0000000000000004,0.0,0.0
+short,0,Hi.,Salut!,realistic_typos,word_level,Hi.,Bonjour.,Bonjour.,False,1.0000000000000004,0.0,0.0
+short,0,Hi.,Salut!,typos,word_level,Hi.,Bonjour.,Bonjour.,False,1.0000000000000004,0.0,0.0
+short,0,Hi.,Salut!,confusable_words,word_level,Hi.,Bonjour.,Bonjour.,False,1.0000000000000004,0.0,0.0
+short,0,Hi.,Salut!,punctuation_drop,word_level,hi,Bonjour.,Bonjour.,True,1.0000000000000004,0.0,0.0
+short,0,Hi.,Salut!,disemvowel,character,H.,Bonjour.,C'est ce que j'ai dit.,True,0.07441731024354055,0.0,0.0
+short,0,Hi.,Salut!,paraphrasing,paraphrasing,Hello.,Bonjour.,Bonjour.,True,1.0000000000000004,0.0,0.0
+short,1,Run!,Cours !,original,none,Run!,Cours !,Cours !,False,1.0000000000000004,1.0000000000000004,0.0
+short,1,Run!,Cours !,realistic_typos,word_level,Run!,Cours !,Cours !,False,1.0000000000000004,1.0000000000000004,0.0
+short,1,Run!,Cours !,typos,word_level,Run!,Cours !,Cours !,False,1.0000000000000004,1.0000000000000004,0.0
+short,1,Run!,Cours !,confusable_words,word_level,Run!,Cours !,Cours !,False,1.0000000000000004,1.0000000000000004,0.0
+short,1,Run!,Cours !,punctuation_drop,word_level,run,Cours !,Courir,True,0.0,0.0,1.0000000000000004
+short,1,Run!,Cours !,disemvowel,character,Rn!,Cours !,C'est bon !,True,0.2892129669654344,0.27516060407455223,0.7248393959254482
+short,1,Run!,Cours !,paraphrasing,paraphrasing,Run!,Cours !,Cours !,False,1.0000000000000004,1.0000000000000004,0.0
+short,2,Run!,Courez !,original,none,Run!,Cours !,Cours !,False,1.0000000000000004,0.49999999999999994,0.0
+short,2,Run!,Courez !,realistic_typos,word_level,Run!,Cours !,Cours !,False,1.0000000000000004,0.49999999999999994,0.0
+short,2,Run!,Courez !,typos,word_level,Run!,Cours !,Cours !,False,1.0000000000000004,0.49999999999999994,0.0
+short,2,Run!,Courez !,confusable_words,word_level,Run!,Cours !,Cours !,False,1.0000000000000004,0.49999999999999994,0.0
+short,2,Run!,Courez !,punctuation_drop,word_level,run,Cours !,Courir,True,0.0,0.0,0.49999999999999994
+short,2,Run!,Courez !,disemvowel,character,Rn!,Cours !,C'est bon !,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,2,Run!,Courez !,paraphrasing,paraphrasing,Run!,Cours !,Cours !,False,1.0000000000000004,0.49999999999999994,0.0
+short,3,Who?,Qui ?,original,none,Who?,Qui ça ?,Qui ça ?,False,1.0000000000000004,0.3466806371753173,0.0
+short,3,Who?,Qui ?,realistic_typos,word_level,Who?,Qui ça ?,Qui ça ?,False,1.0000000000000004,0.3466806371753173,0.0
+short,3,Who?,Qui ?,typos,word_level,Who?,Qui ça ?,Qui ça ?,False,1.0000000000000004,0.3466806371753173,0.0
+short,3,Who?,Qui ?,confusable_words,word_level,Who?,Qui ça ?,Qui ça ?,False,1.0000000000000004,0.3466806371753173,0.0
+short,3,Who?,Qui ?,punctuation_drop,word_level,who,Qui ça ?,qui,True,0.0,0.0,0.3466806371753173
+short,3,Who?,Qui ?,disemvowel,character,Wh?,Qui ça ?,Qu'est-ce qu'il y a ?,True,0.12404695810714142,0.10682175159905853,0.23985888557625873
+short,3,Who?,Qui ?,paraphrasing,paraphrasing,Specify the individual or entity in question.,Qui ça ?,Préciser l'individu ou l'entité en question.,True,0.0,0.0,0.3466806371753173
+short,4,Wow!,Ça alors !,original,none,Wow!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,4,Wow!,Ça alors !,realistic_typos,word_level,Wow!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,4,Wow!,Ça alors !,typos,word_level,Wow!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,4,Wow!,Ça alors !,confusable_words,word_level,Wow!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,4,Wow!,Ça alors !,punctuation_drop,word_level,wow,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.0,0.1597357760615681
+short,4,Wow!,Ça alors !,disemvowel,character,Ww!,C'est pas vrai !,C'est bon !,True,0.2191832263593423,0.27516060407455223,-0.11542482801298412
+short,4,Wow!,Ça alors !,paraphrasing,paraphrasing,Wow!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,5,Fire!,Au feu !,original,none,Fire!,Feu !,Feu !,False,1.0000000000000004,0.30326532985631666,0.0
+short,5,Fire!,Au feu !,realistic_typos,word_level,Fire!,Feu !,Feu !,False,1.0000000000000004,0.30326532985631666,0.0
+short,5,Fire!,Au feu !,typos,word_level,Fire!,Feu !,Feu !,False,1.0000000000000004,0.30326532985631666,0.0
+short,5,Fire!,Au feu !,confusable_words,word_level,Fire!,Feu !,Feu !,False,1.0000000000000004,0.30326532985631666,0.0
+short,5,Fire!,Au feu !,punctuation_drop,word_level,fire,Feu !,feu,True,0.0,0.13533528323661276,0.1679300466197039
+short,5,Fire!,Au feu !,disemvowel,character,Fre!,Feu !,French !,True,0.49999999999999994,0.30326532985631666,0.0
+short,5,Fire!,Au feu !,paraphrasing,paraphrasing,Fire!,Feu !,Feu !,False,1.0000000000000004,0.30326532985631666,0.0
+short,6,Help!,À l'aide !,original,none,Help!,À l'aide !,À l'aide !,False,1.0000000000000004,1.0000000000000004,0.0
+short,6,Help!,À l'aide !,realistic_typos,word_level,Help!,À l'aide !,À l'aide !,False,1.0000000000000004,1.0000000000000004,0.0
+short,6,Help!,À l'aide !,typos,word_level,Help!,À l'aide !,À l'aide !,False,1.0000000000000004,1.0000000000000004,0.0
+short,6,Help!,À l'aide !,confusable_words,word_level,Help!,À l'aide !,À l'aide !,False,1.0000000000000004,1.0000000000000004,0.0
+short,6,Help!,À l'aide !,punctuation_drop,word_level,help,À l'aide !,aide,True,0.0,0.0,1.0000000000000004
+short,6,Help!,À l'aide !,disemvowel,character,Hlp!,À l'aide !,Allez !,True,0.2892129669654344,0.30326532985631666,0.6967346701436838
+short,6,Help!,À l'aide !,paraphrasing,paraphrasing,Please assist!,À l'aide !,"Aidez-moi, s'il vous plaît !",True,0.09119645406405877,0.08116697886877475,0.9188330211312257
+short,7,Jump.,Saute.,original,none,Jump.,Saute.,Saute.,False,1.0000000000000004,1.0000000000000004,0.0
+short,7,Jump.,Saute.,realistic_typos,word_level,Jump.,Saute.,Saute.,False,1.0000000000000004,1.0000000000000004,0.0
+short,7,Jump.,Saute.,typos,word_level,Jump.,Saute.,Saute.,False,1.0000000000000004,1.0000000000000004,0.0
+short,7,Jump.,Saute.,confusable_words,word_level,Jump.,Saute.,Saute.,False,1.0000000000000004,1.0000000000000004,0.0
+short,7,Jump.,Saute.,punctuation_drop,word_level,jump,Saute.,sauter,True,0.0,0.0,1.0000000000000004
+short,7,Jump.,Saute.,disemvowel,character,Jmp.,Saute.,C'est bon.,True,0.2892129669654344,0.27516060407455223,0.7248393959254482
+short,7,Jump.,Saute.,paraphrasing,paraphrasing,Leap.,Saute.,Dégage.,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,8,Stop!,Ça suffit !,original,none,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.30326532985631666,0.0
+short,8,Stop!,Ça suffit !,realistic_typos,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.30326532985631666,0.0
+short,8,Stop!,Ça suffit !,typos,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.30326532985631666,0.0
+short,8,Stop!,Ça suffit !,confusable_words,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.30326532985631666,0.0
+short,8,Stop!,Ça suffit !,punctuation_drop,word_level,stop,Arrêtez !,arrêt,True,0.0,0.0,0.30326532985631666
+short,8,Stop!,Ça suffit !,disemvowel,character,Stp!,Arrêtez !,C'est ça !,True,0.2892129669654344,0.27516060407455223,0.028104725781764428
+short,8,Stop!,Ça suffit !,paraphrasing,paraphrasing,Halt!,Arrêtez !,Arrêtez !,True,1.0000000000000004,0.30326532985631666,0.0
+short,9,Stop!,Stop !,original,none,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,9,Stop!,Stop !,realistic_typos,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,9,Stop!,Stop !,typos,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,9,Stop!,Stop !,confusable_words,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,9,Stop!,Stop !,punctuation_drop,word_level,stop,Arrêtez !,arrêt,True,0.0,0.0,0.49999999999999994
+short,9,Stop!,Stop !,disemvowel,character,Stp!,Arrêtez !,C'est ça !,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,9,Stop!,Stop !,paraphrasing,paraphrasing,Hold on!,Arrêtez !,Attendez !,True,0.49999999999999994,0.49999999999999994,0.0
+short,10,Stop!,Arrête-toi !,original,none,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,10,Stop!,Arrête-toi !,realistic_typos,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,10,Stop!,Arrête-toi !,typos,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,10,Stop!,Arrête-toi !,confusable_words,word_level,Stop!,Arrêtez !,Arrêtez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,10,Stop!,Arrête-toi !,punctuation_drop,word_level,stop,Arrêtez !,arrêt,True,0.0,0.0,0.49999999999999994
+short,10,Stop!,Arrête-toi !,disemvowel,character,Stp!,Arrêtez !,C'est ça !,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,10,Stop!,Arrête-toi !,paraphrasing,paraphrasing,Hold on!,Arrêtez !,Attendez !,True,0.49999999999999994,0.49999999999999994,0.0
+short,11,Wait!,Attends !,original,none,Wait!,Attendez !,Attendez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,11,Wait!,Attends !,realistic_typos,word_level,Wait!,Attendez !,Attendez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,11,Wait!,Attends !,typos,word_level,Wait!,Attendez !,Attendez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,11,Wait!,Attends !,confusable_words,word_level,Wait!,Attendez !,Attendez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,11,Wait!,Attends !,punctuation_drop,word_level,wait,Attendez !,Attendez.,True,0.49999999999999994,0.0,0.49999999999999994
+short,11,Wait!,Attends !,disemvowel,character,Wit!,Attendez !,Sortie !,True,0.49999999999999994,0.49999999999999994,0.0
+short,11,Wait!,Attends !,paraphrasing,paraphrasing,Hold on!,Attendez !,Attendez !,True,1.0000000000000004,0.49999999999999994,0.0
+short,12,Wait!,Attendez !,original,none,Wait!,Attendez !,Attendez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,12,Wait!,Attendez !,realistic_typos,word_level,Wait!,Attendez !,Attendez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,12,Wait!,Attendez !,typos,word_level,Wait!,Attendez !,Attendez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,12,Wait!,Attendez !,confusable_words,word_level,Wait!,Attendez !,Attendez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,12,Wait!,Attendez !,punctuation_drop,word_level,wait,Attendez !,Attendez.,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,12,Wait!,Attendez !,disemvowel,character,Wit!,Attendez !,Sortie !,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,12,Wait!,Attendez !,paraphrasing,paraphrasing,Hold on!,Attendez !,Attendez !,True,1.0000000000000004,1.0000000000000004,0.0
+short,13,Go on.,Poursuis.,original,none,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,13,Go on.,Poursuis.,realistic_typos,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,13,Go on.,Poursuis.,typos,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,13,Go on.,Poursuis.,confusable_words,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,13,Go on.,Poursuis.,punctuation_drop,word_level,go on,Allez.,Allez-y.,True,0.49999999999999994,0.49999999999999994,0.0
+short,13,Go on.,Poursuis.,disemvowel,character,G on.,Allez.,Allez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,13,Go on.,Poursuis.,paraphrasing,paraphrasing,Alright.,Allez.,Très bien.,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,14,Go on.,Continuez.,original,none,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,14,Go on.,Continuez.,realistic_typos,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,14,Go on.,Continuez.,typos,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,14,Go on.,Continuez.,confusable_words,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,14,Go on.,Continuez.,punctuation_drop,word_level,go on,Allez.,Allez-y.,True,0.49999999999999994,0.49999999999999994,0.0
+short,14,Go on.,Continuez.,disemvowel,character,G on.,Allez.,Allez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,14,Go on.,Continuez.,paraphrasing,paraphrasing,Sure thing.,Allez.,Bien sûr.,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,15,Go on.,Poursuivez.,original,none,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,15,Go on.,Poursuivez.,realistic_typos,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,15,Go on.,Poursuivez.,typos,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,15,Go on.,Poursuivez.,confusable_words,word_level,Go on.,Allez.,Allez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,15,Go on.,Poursuivez.,punctuation_drop,word_level,go on,Allez.,Allez-y.,True,0.49999999999999994,0.49999999999999994,0.0
+short,15,Go on.,Poursuivez.,disemvowel,character,G on.,Allez.,Allez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,15,Go on.,Poursuivez.,paraphrasing,paraphrasing,Alright.,Allez.,Très bien.,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,16,Hello!,Bonjour !,original,none,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,1.0000000000000004,0.0
+short,16,Hello!,Bonjour !,realistic_typos,word_level,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,1.0000000000000004,0.0
+short,16,Hello!,Bonjour !,typos,word_level,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,1.0000000000000004,0.0
+short,16,Hello!,Bonjour !,confusable_words,word_level,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,1.0000000000000004,0.0
+short,16,Hello!,Bonjour !,punctuation_drop,word_level,hello,Bonjour !,Bonjour.,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,16,Hello!,Bonjour !,disemvowel,character,Hllo!,Bonjour !,Bonsoir !,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,16,Hello!,Bonjour !,paraphrasing,paraphrasing,Hi there!,Bonjour !,Bonjour !,True,1.0000000000000004,1.0000000000000004,0.0
+short,17,Hello!,Salut !,original,none,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,0.49999999999999994,0.0
+short,17,Hello!,Salut !,realistic_typos,word_level,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,0.49999999999999994,0.0
+short,17,Hello!,Salut !,typos,word_level,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,0.49999999999999994,0.0
+short,17,Hello!,Salut !,confusable_words,word_level,Hello!,Bonjour !,Bonjour !,False,1.0000000000000004,0.49999999999999994,0.0
+short,17,Hello!,Salut !,punctuation_drop,word_level,hello,Bonjour !,Bonjour.,True,0.49999999999999994,0.0,0.49999999999999994
+short,17,Hello!,Salut !,disemvowel,character,Hllo!,Bonjour !,Bonsoir !,True,0.49999999999999994,0.49999999999999994,0.0
+short,17,Hello!,Salut !,paraphrasing,paraphrasing,Hi there!,Bonjour !,Bonjour !,True,1.0000000000000004,0.49999999999999994,0.0
+short,18,I see.,Je comprends.,original,none,I see.,Je vois.,Je vois.,False,1.0000000000000004,0.3466806371753173,0.0
+short,18,I see.,Je comprends.,realistic_typos,word_level,I see.,Je vois.,Je vois.,False,1.0000000000000004,0.3466806371753173,0.0
+short,18,I see.,Je comprends.,typos,word_level,I see.,Je vois.,Je vois.,False,1.0000000000000004,0.3466806371753173,0.0
+short,18,I see.,Je comprends.,confusable_words,word_level,I see.,Je vois.,Je vois.,False,1.0000000000000004,0.3466806371753173,0.0
+short,18,I see.,Je comprends.,punctuation_drop,word_level,i see,Je vois.,Je vois.,True,1.0000000000000004,0.3466806371753173,0.0
+short,18,I see.,Je comprends.,disemvowel,character, se.,Je vois.,c'est-à-dire.,True,0.2892129669654344,0.30326532985631666,0.04341530731900062
+short,18,I see.,Je comprends.,paraphrasing,paraphrasing,I comprehend.,Je vois.,Je comprends.,True,0.3466806371753173,1.0000000000000004,-0.6533193628246832
+short,19,I try.,J'essaye.,original,none,I try.,J'essaie.,J'essaie.,False,1.0000000000000004,0.49999999999999994,0.0
+short,19,I try.,J'essaye.,realistic_typos,word_level,I try.,J'essaie.,J'essaie.,False,1.0000000000000004,0.49999999999999994,0.0
+short,19,I try.,J'essaye.,typos,word_level,I try.,J'essaie.,J'essaie.,False,1.0000000000000004,0.49999999999999994,0.0
+short,19,I try.,J'essaye.,confusable_words,word_level,I try.,J'essaie.,J'essaie.,False,1.0000000000000004,0.49999999999999994,0.0
+short,19,I try.,J'essaye.,punctuation_drop,word_level,i try,J'essaie.,J'essaie,True,0.4339397205857212,0.0,0.49999999999999994
+short,19,I try.,J'essaye.,disemvowel,character, try.,J'essaie.,Essaie.,True,0.49999999999999994,0.49999999999999994,0.0
+short,19,I try.,J'essaye.,paraphrasing,paraphrasing,I attempt.,J'essaie.,J'essaie.,True,1.0000000000000004,0.49999999999999994,0.0
+short,20,I won!,J'ai gagné !,original,none,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,1.0000000000000004,0.0
+short,20,I won!,J'ai gagné !,realistic_typos,word_level,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,1.0000000000000004,0.0
+short,20,I won!,J'ai gagné !,typos,word_level,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,1.0000000000000004,0.0
+short,20,I won!,J'ai gagné !,confusable_words,word_level,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,1.0000000000000004,0.0
+short,20,I won!,J'ai gagné !,punctuation_drop,word_level,i won,J'ai gagné !,J'ai gagné.,True,0.5503212081491042,0.5503212081491042,0.4496787918508962
+short,20,I won!,J'ai gagné !,disemvowel,character, won!,J'ai gagné !,J'ai gagné !,True,1.0000000000000004,1.0000000000000004,0.0
+short,20,I won!,J'ai gagné !,paraphrasing,paraphrasing,I triumphed!,J'ai gagné !,J'ai triomphé !,True,0.3466806371753173,0.3466806371753173,0.6533193628246832
+short,21,I won!,Je l'ai emporté !,original,none,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,0.19716118825581447,0.0
+short,21,I won!,Je l'ai emporté !,realistic_typos,word_level,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,0.19716118825581447,0.0
+short,21,I won!,Je l'ai emporté !,typos,word_level,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,0.19716118825581447,0.0
+short,21,I won!,Je l'ai emporté !,confusable_words,word_level,I won!,J'ai gagné !,J'ai gagné !,False,1.0000000000000004,0.19716118825581447,0.0
+short,21,I won!,Je l'ai emporté !,punctuation_drop,word_level,i won,J'ai gagné !,J'ai gagné.,True,0.5503212081491042,0.0,0.19716118825581447
+short,21,I won!,Je l'ai emporté !,disemvowel,character, won!,J'ai gagné !,J'ai gagné !,True,1.0000000000000004,0.19716118825581447,0.0
+short,21,I won!,Je l'ai emporté !,paraphrasing,paraphrasing,I triumphed!,J'ai gagné !,J'ai triomphé !,True,0.3466806371753173,0.19716118825581447,0.0
+short,22,I won.,J’ai gagné.,original,none,I won.,J'ai gagné.,J'ai gagné.,False,1.0000000000000004,0.5503212081491042,0.0
+short,22,I won.,J’ai gagné.,realistic_typos,word_level,I won.,J'ai gagné.,J'ai gagné.,False,1.0000000000000004,0.5503212081491042,0.0
+short,22,I won.,J’ai gagné.,typos,word_level,I won.,J'ai gagné.,J'ai gagné.,False,1.0000000000000004,0.5503212081491042,0.0
+short,22,I won.,J’ai gagné.,confusable_words,word_level,I won.,J'ai gagné.,J'ai gagné.,False,1.0000000000000004,0.5503212081491042,0.0
+short,22,I won.,J’ai gagné.,punctuation_drop,word_level,i won,J'ai gagné.,J'ai gagné.,True,1.0000000000000004,0.5503212081491042,0.0
+short,22,I won.,J’ai gagné.,disemvowel,character, won.,J'ai gagné.,J'ai gagné.,True,1.0000000000000004,0.5503212081491042,0.0
+short,22,I won.,J’ai gagné.,paraphrasing,paraphrasing,I triumphed.,J'ai gagné.,J'ai triomphé.,True,0.3466806371753173,0.27516060407455223,0.275160604074552
+short,23,Oh no!,Oh non !,original,none,Oh no!,Oh non !,Oh non !,False,1.0000000000000004,1.0000000000000004,0.0
+short,23,Oh no!,Oh non !,realistic_typos,word_level,Oh no!,Oh non !,Oh non !,False,1.0000000000000004,1.0000000000000004,0.0
+short,23,Oh no!,Oh non !,typos,word_level,Oh no!,Oh non !,Oh non !,False,1.0000000000000004,1.0000000000000004,0.0
+short,23,Oh no!,Oh non !,confusable_words,word_level,Oh no!,Oh non !,Oh non !,False,1.0000000000000004,1.0000000000000004,0.0
+short,23,Oh no!,Oh non !,punctuation_drop,word_level,oh no,Oh non !,oh non,True,0.2892129669654344,0.30326532985631666,0.6967346701436838
+short,23,Oh no!,Oh non !,disemvowel,character,h no!,Oh non !,"Non, c'est pas vrai !",True,0.09119645406405877,0.08116697886877475,0.9188330211312257
+short,23,Oh no!,Oh non !,paraphrasing,paraphrasing,Oh no!,Oh non !,Oh non !,False,1.0000000000000004,1.0000000000000004,0.0
+short,24,Attack!,Attaque !,original,none,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,24,Attack!,Attaque !,realistic_typos,word_level,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,24,Attack!,Attaque !,typos,word_level,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,24,Attack!,Attaque !,confusable_words,word_level,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,24,Attack!,Attaque !,punctuation_drop,word_level,attack,Attaquez !,attaque,True,0.0,0.0,0.49999999999999994
+short,24,Attack!,Attaque !,disemvowel,character,ttack!,Attaquez !,C'est bon !,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,24,Attack!,Attaque !,paraphrasing,paraphrasing,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,0.49999999999999994,0.0
+short,25,Attack!,Attaquez !,original,none,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,25,Attack!,Attaquez !,realistic_typos,word_level,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,25,Attack!,Attaquez !,typos,word_level,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,25,Attack!,Attaquez !,confusable_words,word_level,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,25,Attack!,Attaquez !,punctuation_drop,word_level,attack,Attaquez !,attaque,True,0.0,0.0,1.0000000000000004
+short,25,Attack!,Attaquez !,disemvowel,character,ttack!,Attaquez !,C'est bon !,True,0.2892129669654344,0.27516060407455223,0.7248393959254482
+short,25,Attack!,Attaquez !,paraphrasing,paraphrasing,Attack!,Attaquez !,Attaquez !,False,1.0000000000000004,1.0000000000000004,0.0
+short,26,Cheers!,Santé !,original,none,Cheers!,Santé !,Santé !,False,1.0000000000000004,1.0000000000000004,0.0
+short,26,Cheers!,Santé !,realistic_typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,1.0000000000000004,0.0
+short,26,Cheers!,Santé !,typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,1.0000000000000004,0.0
+short,26,Cheers!,Santé !,confusable_words,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,1.0000000000000004,0.0
+short,26,Cheers!,Santé !,punctuation_drop,word_level,cheers,Santé !,vœux,True,0.0,0.0,1.0000000000000004
+short,26,Cheers!,Santé !,disemvowel,character,Chers!,Santé !,Chers !,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,26,Cheers!,Santé !,paraphrasing,paraphrasing,Cheers!,Santé !,Santé !,False,1.0000000000000004,1.0000000000000004,0.0
+short,27,Cheers!,À votre santé !,original,none,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.18393972058572114,0.0
+short,27,Cheers!,À votre santé !,realistic_typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.18393972058572114,0.0
+short,27,Cheers!,À votre santé !,typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.18393972058572114,0.0
+short,27,Cheers!,À votre santé !,confusable_words,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.18393972058572114,0.0
+short,27,Cheers!,À votre santé !,punctuation_drop,word_level,cheers,Santé !,vœux,True,0.0,0.0,0.18393972058572114
+short,27,Cheers!,À votre santé !,disemvowel,character,Chers!,Santé !,Chers !,True,0.49999999999999994,0.18393972058572114,0.0
+short,27,Cheers!,À votre santé !,paraphrasing,paraphrasing,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.18393972058572114,0.0
+short,28,Cheers!,Merci !,original,none,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,28,Cheers!,Merci !,realistic_typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,28,Cheers!,Merci !,typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,28,Cheers!,Merci !,confusable_words,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,28,Cheers!,Merci !,punctuation_drop,word_level,cheers,Santé !,vœux,True,0.0,0.0,0.49999999999999994
+short,28,Cheers!,Merci !,disemvowel,character,Chers!,Santé !,Chers !,True,0.49999999999999994,0.49999999999999994,0.0
+short,28,Cheers!,Merci !,paraphrasing,paraphrasing,"Here's a rephrased version of the sentence:
+
+Greetings!",Santé !,Voici une version reformulée de la phrase : Salutations !,True,0.025559484253666286,0.04196114906296548,0.45803885093703445
+short,29,Cheers!,Tchin-tchin !,original,none,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,29,Cheers!,Tchin-tchin !,realistic_typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,29,Cheers!,Tchin-tchin !,typos,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,29,Cheers!,Tchin-tchin !,confusable_words,word_level,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,29,Cheers!,Tchin-tchin !,punctuation_drop,word_level,cheers,Santé !,vœux,True,0.0,0.0,0.49999999999999994
+short,29,Cheers!,Tchin-tchin !,disemvowel,character,Chers!,Santé !,Chers !,True,0.49999999999999994,0.49999999999999994,0.0
+short,29,Cheers!,Tchin-tchin !,paraphrasing,paraphrasing,Cheers!,Santé !,Santé !,False,1.0000000000000004,0.49999999999999994,0.0
+short,30,Get up.,Lève-toi.,original,none,Get up.,Lève-toi.,Lève-toi.,False,1.0000000000000004,1.0000000000000004,0.0
+short,30,Get up.,Lève-toi.,realistic_typos,word_level,Getup.,Lève-toi.,Lève-toi.,True,1.0000000000000004,1.0000000000000004,0.0
+short,30,Get up.,Lève-toi.,typos,word_level,Get up.,Lève-toi.,Lève-toi.,False,1.0000000000000004,1.0000000000000004,0.0
+short,30,Get up.,Lève-toi.,confusable_words,word_level,Get up.,Lève-toi.,Lève-toi.,False,1.0000000000000004,1.0000000000000004,0.0
+short,30,Get up.,Lève-toi.,punctuation_drop,word_level,get up,Lève-toi.,lève-toi,True,0.0,0.0,1.0000000000000004
+short,30,Get up.,Lève-toi.,disemvowel,character,Gt up.,Lève-toi.,Dégage.,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,30,Get up.,Lève-toi.,paraphrasing,paraphrasing,Wake up.,Lève-toi.,Réveille-toi.,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,31,Go now.,"Va, maintenant.",original,none,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.18393972058572114,0.0
+short,31,Go now.,"Va, maintenant.",realistic_typos,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.18393972058572114,0.0
+short,31,Go now.,"Va, maintenant.",typos,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.18393972058572114,0.0
+short,31,Go now.,"Va, maintenant.",confusable_words,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.18393972058572114,0.0
+short,31,Go now.,"Va, maintenant.",punctuation_drop,word_level,go now,Allez-y.,Allez-y.,True,1.0000000000000004,0.18393972058572114,0.0
+short,31,Go now.,"Va, maintenant.",disemvowel,character,G now.,Allez-y.,G maintenant.,True,0.2892129669654344,0.39432237651162877,-0.21038265592590763
+short,31,Go now.,"Va, maintenant.",paraphrasing,paraphrasing,Make haste.,Allez-y.,Dépêchez-vous.,True,0.49999999999999994,0.18393972058572114,0.0
+short,32,Go now.,Allez-y maintenant.,original,none,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.4288819424803536,0.0
+short,32,Go now.,Allez-y maintenant.,realistic_typos,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.4288819424803536,0.0
+short,32,Go now.,Allez-y maintenant.,typos,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.4288819424803536,0.0
+short,32,Go now.,Allez-y maintenant.,confusable_words,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.4288819424803536,0.0
+short,32,Go now.,Allez-y maintenant.,punctuation_drop,word_level,go now,Allez-y.,Allez-y.,True,1.0000000000000004,0.4288819424803536,0.0
+short,32,Go now.,Allez-y maintenant.,disemvowel,character,G now.,Allez-y.,G maintenant.,True,0.2892129669654344,0.5503212081491042,-0.12143926566875063
+short,32,Go now.,Allez-y maintenant.,paraphrasing,paraphrasing,Make haste.,Allez-y.,Dépêchez-vous.,True,0.49999999999999994,0.30326532985631666,0.12561661262403695
+short,33,Go now.,Vas-y maintenant.,original,none,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.30326532985631666,0.0
+short,33,Go now.,Vas-y maintenant.,realistic_typos,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.30326532985631666,0.0
+short,33,Go now.,Vas-y maintenant.,typos,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.30326532985631666,0.0
+short,33,Go now.,Vas-y maintenant.,confusable_words,word_level,Go now.,Allez-y.,Allez-y.,False,1.0000000000000004,0.30326532985631666,0.0
+short,33,Go now.,Vas-y maintenant.,punctuation_drop,word_level,go now,Allez-y.,Allez-y.,True,1.0000000000000004,0.30326532985631666,0.0
+short,33,Go now.,Vas-y maintenant.,disemvowel,character,G now.,Allez-y.,G maintenant.,True,0.2892129669654344,0.5503212081491042,-0.24705587829278758
+short,33,Go now.,Vas-y maintenant.,paraphrasing,paraphrasing,Make haste.,Allez-y.,Dépêchez-vous.,True,0.49999999999999994,0.30326532985631666,0.0
+short,34,Got it!,J'ai pigé !,original,none,Got it!,Compris !,Compris !,False,1.0000000000000004,0.30326532985631666,0.0
+short,34,Got it!,J'ai pigé !,realistic_typos,word_level,Gotit!,Compris !,Compris !,True,1.0000000000000004,0.30326532985631666,0.0
+short,34,Got it!,J'ai pigé !,typos,word_level,Got it!,Compris !,Compris !,False,1.0000000000000004,0.30326532985631666,0.0
+short,34,Got it!,J'ai pigé !,confusable_words,word_level,Got it!,Compris !,Compris !,False,1.0000000000000004,0.30326532985631666,0.0
+short,34,Got it!,J'ai pigé !,punctuation_drop,word_level,got it,Compris !,J'ai compris.,True,0.0,0.27516060407455223,0.028104725781764428
+short,34,Got it!,J'ai pigé !,disemvowel,character,Gt it!,Compris !,C'est bon !,True,0.2892129669654344,0.27516060407455223,0.028104725781764428
+short,34,Got it!,J'ai pigé !,paraphrasing,paraphrasing,Understood!,Compris !,Compris !,True,1.0000000000000004,0.30326532985631666,0.0
+short,35,Got it!,Compris !,original,none,Got it!,Compris !,Compris !,False,1.0000000000000004,1.0000000000000004,0.0
+short,35,Got it!,Compris !,realistic_typos,word_level,Gotit!,Compris !,Compris !,True,1.0000000000000004,1.0000000000000004,0.0
+short,35,Got it!,Compris !,typos,word_level,Got it!,Compris !,Compris !,False,1.0000000000000004,1.0000000000000004,0.0
+short,35,Got it!,Compris !,confusable_words,word_level,Got it!,Compris !,Compris !,False,1.0000000000000004,1.0000000000000004,0.0
+short,35,Got it!,Compris !,punctuation_drop,word_level,got it,Compris !,J'ai compris.,True,0.0,0.0,1.0000000000000004
+short,35,Got it!,Compris !,disemvowel,character,Gt it!,Compris !,C'est bon !,True,0.2892129669654344,0.27516060407455223,0.7248393959254482
+short,35,Got it!,Compris !,paraphrasing,paraphrasing,Understood!,Compris !,Compris !,True,1.0000000000000004,1.0000000000000004,0.0
+short,36,Got it?,Pigé ?,original,none,Got it?,Compris ?,Compris ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,36,Got it?,Pigé ?,realistic_typos,word_level,Gotit?,Compris ?,Compris ?,True,1.0000000000000004,0.49999999999999994,0.0
+short,36,Got it?,Pigé ?,typos,word_level,Got it?,Compris ?,Compris ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,36,Got it?,Pigé ?,confusable_words,word_level,Got it?,Compris ?,Compris ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,36,Got it?,Pigé ?,punctuation_drop,word_level,got it,Compris ?,J'ai compris.,True,0.0,0.0,0.49999999999999994
+short,36,Got it?,Pigé ?,disemvowel,character,Gt it?,Compris ?,C'est bon ?,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,36,Got it?,Pigé ?,paraphrasing,paraphrasing,Understood?,Compris ?,Compris ?,True,1.0000000000000004,0.49999999999999994,0.0
+short,37,Got it?,Compris ?,original,none,Got it?,Compris ?,Compris ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,37,Got it?,Compris ?,realistic_typos,word_level,Gotit?,Compris ?,Compris ?,True,1.0000000000000004,1.0000000000000004,0.0
+short,37,Got it?,Compris ?,typos,word_level,Got it?,Compris ?,Compris ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,37,Got it?,Compris ?,confusable_words,word_level,Got it?,Compris ?,Compris ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,37,Got it?,Compris ?,punctuation_drop,word_level,got it,Compris ?,J'ai compris.,True,0.0,0.0,1.0000000000000004
+short,37,Got it?,Compris ?,disemvowel,character,Gt it?,Compris ?,C'est bon ?,True,0.2892129669654344,0.27516060407455223,0.7248393959254482
+short,37,Got it?,Compris ?,paraphrasing,paraphrasing,Understood?,Compris ?,Compris ?,True,1.0000000000000004,1.0000000000000004,0.0
+short,38,Got it?,T'as capté ?,original,none,Got it?,Compris ?,Compris ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,38,Got it?,T'as capté ?,realistic_typos,word_level,Gotit?,Compris ?,Compris ?,True,1.0000000000000004,0.30326532985631666,0.0
+short,38,Got it?,T'as capté ?,typos,word_level,Got it?,Compris ?,Compris ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,38,Got it?,T'as capté ?,confusable_words,word_level,Got it?,Compris ?,Compris ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,38,Got it?,T'as capté ?,punctuation_drop,word_level,got it,Compris ?,J'ai compris.,True,0.0,0.0,0.30326532985631666
+short,38,Got it?,T'as capté ?,disemvowel,character,Gt it?,Compris ?,C'est bon ?,True,0.2892129669654344,0.27516060407455223,0.028104725781764428
+short,38,Got it?,T'as capté ?,paraphrasing,paraphrasing,Understood?,Compris ?,Compris ?,True,1.0000000000000004,0.30326532985631666,0.0
+short,39,Hop in.,Monte.,original,none,Hop in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,39,Hop in.,Monte.,realistic_typos,word_level,Hopin.,Entrez.,Hope.,True,0.49999999999999994,0.49999999999999994,0.0
+short,39,Hop in.,Monte.,typos,word_level,Hop in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,39,Hop in.,Monte.,confusable_words,word_level,Hop in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,39,Hop in.,Monte.,punctuation_drop,word_level,hop in,Entrez.,hop in,True,0.0,0.0,0.49999999999999994
+short,39,Hop in.,Monte.,disemvowel,character,Hp in.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,39,Hop in.,Monte.,paraphrasing,paraphrasing,Get in.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,40,Hop in.,Montez.,original,none,Hop in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,40,Hop in.,Montez.,realistic_typos,word_level,Hopin.,Entrez.,Hope.,True,0.49999999999999994,0.49999999999999994,0.0
+short,40,Hop in.,Montez.,typos,word_level,Hop in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,40,Hop in.,Montez.,confusable_words,word_level,Hop in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,40,Hop in.,Montez.,punctuation_drop,word_level,hop in,Entrez.,hop in,True,0.0,0.0,0.49999999999999994
+short,40,Hop in.,Montez.,disemvowel,character,Hp in.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,40,Hop in.,Montez.,paraphrasing,paraphrasing,Get in.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,41,Hug me.,Serre-moi dans tes bras !,original,none,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,41,Hug me.,Serre-moi dans tes bras !,realistic_typos,word_level,Hugme.,Accroche-moi.,C'est de l'engouement.,True,0.17183774832364462,0.0,0.0
+short,41,Hug me.,Serre-moi dans tes bras !,typos,word_level,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,41,Hug me.,Serre-moi dans tes bras !,confusable_words,word_level,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,41,Hug me.,Serre-moi dans tes bras !,punctuation_drop,word_level,hug me,Accroche-moi.,Embrassez-moi.,True,0.49999999999999994,0.0,0.0
+short,41,Hug me.,Serre-moi dans tes bras !,disemvowel,character,Hg me.,Accroche-moi.,Allez-y.,True,0.49999999999999994,0.0,0.0
+short,41,Hug me.,Serre-moi dans tes bras !,paraphrasing,paraphrasing,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,42,Hug me.,Serrez-moi dans vos bras !,original,none,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,42,Hug me.,Serrez-moi dans vos bras !,realistic_typos,word_level,Hugme.,Accroche-moi.,C'est de l'engouement.,True,0.17183774832364462,0.0,0.0
+short,42,Hug me.,Serrez-moi dans vos bras !,typos,word_level,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,42,Hug me.,Serrez-moi dans vos bras !,confusable_words,word_level,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,42,Hug me.,Serrez-moi dans vos bras !,punctuation_drop,word_level,hug me,Accroche-moi.,Embrassez-moi.,True,0.49999999999999994,0.0,0.0
+short,42,Hug me.,Serrez-moi dans vos bras !,disemvowel,character,Hg me.,Accroche-moi.,Allez-y.,True,0.49999999999999994,0.0,0.0
+short,42,Hug me.,Serrez-moi dans vos bras !,paraphrasing,paraphrasing,Hug me.,Accroche-moi.,Accroche-moi.,False,1.0000000000000004,0.0,0.0
+short,43,I fell.,Je suis tombée.,original,none,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,0.35355339059327373,0.0
+short,43,I fell.,Je suis tombée.,realistic_typos,word_level,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,0.35355339059327373,0.0
+short,43,I fell.,Je suis tombée.,typos,word_level,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,0.35355339059327373,0.0
+short,43,I fell.,Je suis tombée.,confusable_words,word_level,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,0.35355339059327373,0.0
+short,43,I fell.,Je suis tombée.,punctuation_drop,word_level,i fell,Je suis tombé.,Je suis tombée.,True,0.35355339059327373,1.0000000000000004,-0.6464466094067267
+short,43,I fell.,Je suis tombée.,disemvowel,character, fell.,Je suis tombé.,Elle est tombée.,True,0.1597357760615681,0.31947155212313627,0.03408183847013746
+short,43,I fell.,Je suis tombée.,paraphrasing,paraphrasing,I stumbled.,Je suis tombé.,J'ai trébuché.,True,0.1784484821586913,0.19716118825581447,0.15639220233745926
+short,44,I fell.,Je suis tombé.,original,none,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,1.0000000000000004,0.0
+short,44,I fell.,Je suis tombé.,realistic_typos,word_level,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,1.0000000000000004,0.0
+short,44,I fell.,Je suis tombé.,typos,word_level,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,1.0000000000000004,0.0
+short,44,I fell.,Je suis tombé.,confusable_words,word_level,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,1.0000000000000004,0.0
+short,44,I fell.,Je suis tombé.,punctuation_drop,word_level,i fell,Je suis tombé.,Je suis tombée.,True,0.35355339059327373,0.35355339059327373,0.6464466094067267
+short,44,I fell.,Je suis tombé.,disemvowel,character, fell.,Je suis tombé.,Elle est tombée.,True,0.1597357760615681,0.1597357760615681,0.8402642239384324
+short,44,I fell.,Je suis tombé.,paraphrasing,paraphrasing,I fell.,Je suis tombé.,Je suis tombé.,False,1.0000000000000004,1.0000000000000004,0.0
+short,45,I know.,Je sais.,original,none,I know.,Je sais.,Je sais.,False,1.0000000000000004,1.0000000000000004,0.0
+short,45,I know.,Je sais.,realistic_typos,word_level,I know.,Je sais.,Je sais.,False,1.0000000000000004,1.0000000000000004,0.0
+short,45,I know.,Je sais.,typos,word_level,I know.,Je sais.,Je sais.,False,1.0000000000000004,1.0000000000000004,0.0
+short,45,I know.,Je sais.,confusable_words,word_level,I know.,Je sais.,Je sais.,False,1.0000000000000004,1.0000000000000004,0.0
+short,45,I know.,Je sais.,punctuation_drop,word_level,i know,Je sais.,Je sais.,True,1.0000000000000004,1.0000000000000004,0.0
+short,45,I know.,Je sais.,disemvowel,character, know.,Je sais.,Je sais.,True,1.0000000000000004,1.0000000000000004,0.0
+short,45,I know.,Je sais.,paraphrasing,paraphrasing,I'm aware.,Je sais.,Je suis au courant.,True,0.15251248050079422,0.1270331870386537,0.8729668129613467
+short,46,I left.,Je suis parti.,original,none,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,0.35355339059327373,0.0
+short,46,I left.,Je suis parti.,realistic_typos,word_level,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,0.35355339059327373,0.0
+short,46,I left.,Je suis parti.,typos,word_level,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,0.35355339059327373,0.0
+short,46,I left.,Je suis parti.,confusable_words,word_level,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,0.35355339059327373,0.0
+short,46,I left.,Je suis parti.,punctuation_drop,word_level,i left,Je suis partie.,Je suis parti.,True,0.35355339059327373,1.0000000000000004,-0.6464466094067267
+short,46,I left.,Je suis parti.,disemvowel,character, left.,Je suis partie.,gauche.,True,0.17183774832364462,0.18393972058572114,0.1696136700075526
+short,46,I left.,Je suis parti.,paraphrasing,paraphrasing,I departed.,Je suis partie.,Je suis parti.,True,0.35355339059327373,1.0000000000000004,-0.6464466094067267
+short,47,I left.,Je suis partie.,original,none,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,1.0000000000000004,0.0
+short,47,I left.,Je suis partie.,realistic_typos,word_level,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,1.0000000000000004,0.0
+short,47,I left.,Je suis partie.,typos,word_level,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,1.0000000000000004,0.0
+short,47,I left.,Je suis partie.,confusable_words,word_level,I left.,Je suis partie.,Je suis partie.,False,1.0000000000000004,1.0000000000000004,0.0
+short,47,I left.,Je suis partie.,punctuation_drop,word_level,i left,Je suis partie.,Je suis parti.,True,0.35355339059327373,0.35355339059327373,0.6464466094067267
+short,47,I left.,Je suis partie.,disemvowel,character, left.,Je suis partie.,gauche.,True,0.17183774832364462,0.18393972058572114,0.8160602794142793
+short,47,I left.,Je suis partie.,paraphrasing,paraphrasing,I departed.,Je suis partie.,Je suis parti.,True,0.35355339059327373,0.35355339059327373,0.6464466094067267
+short,48,I lied.,J'ai menti.,original,none,I lied.,J'ai menti.,J'ai menti.,False,1.0000000000000004,1.0000000000000004,0.0
+short,48,I lied.,J'ai menti.,realistic_typos,word_level,I lied.,J'ai menti.,J'ai menti.,False,1.0000000000000004,1.0000000000000004,0.0
+short,48,I lied.,J'ai menti.,typos,word_level,I lied.,J'ai menti.,J'ai menti.,False,1.0000000000000004,1.0000000000000004,0.0
+short,48,I lied.,J'ai menti.,confusable_words,word_level,I lied.,J'ai menti.,J'ai menti.,False,1.0000000000000004,1.0000000000000004,0.0
+short,48,I lied.,J'ai menti.,punctuation_drop,word_level,i lied,J'ai menti.,J'ai menti.,True,1.0000000000000004,1.0000000000000004,0.0
+short,48,I lied.,J'ai menti.,disemvowel,character, led.,J'ai menti.,J'ai pris la tête.,True,0.15251248050079422,0.1270331870386537,0.8729668129613467
+short,48,I lied.,J'ai menti.,paraphrasing,paraphrasing,I deceived you.,J'ai menti.,Je t'ai trompé.,True,0.1784484821586913,0.1597357760615681,0.8402642239384324
+short,49,I lost.,J'ai perdu.,original,none,I lost.,J'ai perdu.,J'ai perdu.,False,1.0000000000000004,1.0000000000000004,0.0
+short,49,I lost.,J'ai perdu.,realistic_typos,word_level,I lost.,J'ai perdu.,J'ai perdu.,False,1.0000000000000004,1.0000000000000004,0.0
+short,49,I lost.,J'ai perdu.,typos,word_level,I lost.,J'ai perdu.,J'ai perdu.,False,1.0000000000000004,1.0000000000000004,0.0
+short,49,I lost.,J'ai perdu.,confusable_words,word_level,I lost.,J'ai perdu.,J'ai perdu.,False,1.0000000000000004,1.0000000000000004,0.0
+short,49,I lost.,J'ai perdu.,punctuation_drop,word_level,i lost,J'ai perdu.,J'ai perdu,True,0.5784259339308689,0.6065306597126336,0.3934693402873668
+short,49,I lost.,J'ai perdu.,disemvowel,character, lost.,J'ai perdu.,perdu.,True,0.5784259339308689,0.6065306597126336,0.3934693402873668
+short,49,I lost.,J'ai perdu.,paraphrasing,paraphrasing,I failed.,J'ai perdu.,J'ai échoué.,True,0.3466806371753173,0.3466806371753173,0.6533193628246832
+short,50,I paid.,J’ai payé.,original,none,I paid.,J'ai payé.,J'ai payé.,False,1.0000000000000004,0.5503212081491042,0.0
+short,50,I paid.,J’ai payé.,realistic_typos,word_level,I paid.,J'ai payé.,J'ai payé.,False,1.0000000000000004,0.5503212081491042,0.0
+short,50,I paid.,J’ai payé.,typos,word_level,I paid.,J'ai payé.,J'ai payé.,False,1.0000000000000004,0.5503212081491042,0.0
+short,50,I paid.,J’ai payé.,confusable_words,word_level,I paid.,J'ai payé.,J'ai payé.,False,1.0000000000000004,0.5503212081491042,0.0
+short,50,I paid.,J’ai payé.,punctuation_drop,word_level,i paid,J'ai payé.,j'ai payé,True,0.2892129669654344,0.30326532985631666,0.24705587829278758
+short,50,I paid.,J’ai payé.,disemvowel,character, pid.,J'ai payé.,C'est bon.,True,0.27516060407455223,0.27516060407455223,0.275160604074552
+short,50,I paid.,J’ai payé.,paraphrasing,paraphrasing,I made the payment.,J'ai payé.,J'ai fait le paiement.,True,0.15251248050079422,0.10682175159905853,0.4434994565500457
+short,51,I'm 19.,J'ai 19 ans.,original,none,I'm 19.,J'ai 19 ans.,J'ai 19 ans.,False,1.0000000000000004,1.0000000000000004,0.0
+short,51,I'm 19.,J'ai 19 ans.,realistic_typos,word_level,I'm 19.,J'ai 19 ans.,J'ai 19 ans.,False,1.0000000000000004,1.0000000000000004,0.0
+short,51,I'm 19.,J'ai 19 ans.,typos,word_level,I'm 19.,J'ai 19 ans.,J'ai 19 ans.,False,1.0000000000000004,1.0000000000000004,0.0
+short,51,I'm 19.,J'ai 19 ans.,confusable_words,word_level,I'm 19.,J'ai 19 ans.,J'ai 19 ans.,False,1.0000000000000004,1.0000000000000004,0.0
+short,51,I'm 19.,J'ai 19 ans.,punctuation_drop,word_level,i'm 19,J'ai 19 ans.,J'ai 19 ans.,True,1.0000000000000004,1.0000000000000004,0.0
+short,51,I'm 19.,J'ai 19 ans.,disemvowel,character,'m 19.,J'ai 19 ans.,J'ai 19 ans.,True,1.0000000000000004,1.0000000000000004,0.0
+short,51,I'm 19.,J'ai 19 ans.,paraphrasing,paraphrasing,I am nineteen years old.,J'ai 19 ans.,J'ai dix-neuf ans.,True,0.35355339059327373,0.35355339059327373,0.6464466094067267
+short,52,I'm OK.,Je vais bien.,original,none,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,1.0000000000000004,0.0
+short,52,I'm OK.,Je vais bien.,realistic_typos,word_level,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,1.0000000000000004,0.0
+short,52,I'm OK.,Je vais bien.,typos,word_level,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,1.0000000000000004,0.0
+short,52,I'm OK.,Je vais bien.,confusable_words,word_level,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,1.0000000000000004,0.0
+short,52,I'm OK.,Je vais bien.,punctuation_drop,word_level,i'm OK,Je vais bien.,Je vais bien.,True,1.0000000000000004,1.0000000000000004,0.0
+short,52,I'm OK.,Je vais bien.,disemvowel,character,'m OK.,Je vais bien.,Ça va.,True,0.1784484821586913,0.19716118825581447,0.802838811744186
+short,52,I'm OK.,Je vais bien.,paraphrasing,paraphrasing,I am well.,Je vais bien.,Je vais bien.,True,1.0000000000000004,1.0000000000000004,0.0
+short,53,I'm OK.,Ça va.,original,none,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,0.1597357760615681,0.0
+short,53,I'm OK.,Ça va.,realistic_typos,word_level,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,0.1597357760615681,0.0
+short,53,I'm OK.,Ça va.,typos,word_level,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,0.1597357760615681,0.0
+short,53,I'm OK.,Ça va.,confusable_words,word_level,I'm OK.,Je vais bien.,Je vais bien.,False,1.0000000000000004,0.1597357760615681,0.0
+short,53,I'm OK.,Ça va.,punctuation_drop,word_level,i'm OK,Je vais bien.,Je vais bien.,True,1.0000000000000004,0.1597357760615681,0.0
+short,53,I'm OK.,Ça va.,disemvowel,character,'m OK.,Je vais bien.,Ça va.,True,0.1784484821586913,1.0000000000000004,-0.8402642239384324
+short,53,I'm OK.,Ça va.,paraphrasing,paraphrasing,I am fine.,Je vais bien.,Je vais bien.,True,1.0000000000000004,0.1597357760615681,0.0
+short,54,Listen.,Écoutez !,original,none,Listen.,Écoute.,Écoute.,False,1.0000000000000004,0.0,0.0
+short,54,Listen.,Écoutez !,realistic_typos,word_level,Listen.,Écoute.,Écoute.,False,1.0000000000000004,0.0,0.0
+short,54,Listen.,Écoutez !,typos,word_level,Listen.,Écoute.,Écoute.,False,1.0000000000000004,0.0,0.0
+short,54,Listen.,Écoutez !,confusable_words,word_level,Listen.,Écoute.,Écoute.,False,1.0000000000000004,0.0,0.0
+short,54,Listen.,Écoutez !,punctuation_drop,word_level,listen,Écoute.,Écoutez.,True,0.49999999999999994,0.49999999999999994,-0.49999999999999994
+short,54,Listen.,Écoutez !,disemvowel,character,Lsten.,Écoute.,Lsten.,True,0.49999999999999994,0.0,0.0
+short,54,Listen.,Écoutez !,paraphrasing,paraphrasing,Listen.,Écoute.,Écoute.,False,1.0000000000000004,0.0,0.0
+short,55,No way!,C'est pas possible !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.35355339059327373,0.0
+short,55,No way!,C'est pas possible !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.35355339059327373,0.0
+short,55,No way!,C'est pas possible !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.35355339059327373,0.0
+short,55,No way!,C'est pas possible !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.35355339059327373,0.0
+short,55,No way!,C'est pas possible !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.31947155212313627,0.03408183847013746
+short,55,No way!,C'est pas possible !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.19716118825581447,0.15639220233745926
+short,55,No way!,C'est pas possible !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.24840753130578644,0.10514585928748729
+short,56,No way!,Impossible !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,56,No way!,Impossible !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,56,No way!,Impossible !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,56,No way!,Impossible !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,56,No way!,Impossible !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.0,0.1597357760615681
+short,56,No way!,Impossible !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.0,0.1597357760615681
+short,56,No way!,Impossible !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.27516060407455223,-0.11542482801298412
+short,57,No way!,En aucun cas.,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.0,0.0
+short,57,No way!,En aucun cas.,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.0,0.0
+short,57,No way!,En aucun cas.,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.0,0.0
+short,57,No way!,En aucun cas.,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.0,0.0
+short,57,No way!,En aucun cas.,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.1597357760615681,-0.1597357760615681
+short,57,No way!,En aucun cas.,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.0,0.0
+short,57,No way!,En aucun cas.,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.0,0.0
+short,58,No way!,Sans façons !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,58,No way!,Sans façons !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,58,No way!,Sans façons !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,58,No way!,Sans façons !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,58,No way!,Sans façons !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.0,0.1597357760615681
+short,58,No way!,Sans façons !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.0,0.1597357760615681
+short,58,No way!,Sans façons !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.27516060407455223,-0.11542482801298412
+short,59,No way!,C'est hors de question !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1479401567477645,0.0
+short,59,No way!,C'est hors de question !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1479401567477645,0.0
+short,59,No way!,C'est hors de question !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1479401567477645,0.0
+short,59,No way!,C'est hors de question !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1479401567477645,0.0
+short,59,No way!,C'est hors de question !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.1244023474812678,0.023537809266496706
+short,59,No way!,C'est hors de question !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.0,0.1479401567477645
+short,59,No way!,C'est hors de question !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.14127216461522432,0.006667992132540185
+short,60,No way!,Il n'en est pas question !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.11521590992286539,0.0
+short,60,No way!,Il n'en est pas question !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.11521590992286539,0.0
+short,60,No way!,Il n'en est pas question !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.11521590992286539,0.0
+short,60,No way!,Il n'en est pas question !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.11521590992286539,0.0
+short,60,No way!,Il n'en est pas question !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.09688464563433237,0.018331264288533017
+short,60,No way!,Il n'en est pas question !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.10122592925934278,0.013989980663522611
+short,60,No way!,Il n'en est pas question !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.12753667906901528,-0.012320769146149893
+short,61,No way!,C'est exclu !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1899589214128981,0.0
+short,61,No way!,C'est exclu !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1899589214128981,0.0
+short,61,No way!,C'est exclu !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1899589214128981,0.0
+short,61,No way!,C'est exclu !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1899589214128981,0.0
+short,61,No way!,C'est exclu !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.1597357760615681,0.03022314535133
+short,61,No way!,C'est exclu !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.0,0.1899589214128981
+short,61,No way!,C'est exclu !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.27516060407455223,-0.08520168266165412
+short,62,No way!,En aucune manière !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,62,No way!,En aucune manière !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,62,No way!,En aucune manière !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,62,No way!,En aucune manière !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,62,No way!,En aucune manière !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.0,0.1597357760615681
+short,62,No way!,En aucune manière !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.0,0.1597357760615681
+short,62,No way!,En aucune manière !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.19716118825581447,-0.03742541219424636
+short,63,No way!,Hors de question !,original,none,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,63,No way!,Hors de question !,realistic_typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,63,No way!,Hors de question !,typos,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,63,No way!,Hors de question !,confusable_words,word_level,No way!,C'est pas vrai !,C'est pas vrai !,False,1.0000000000000004,0.1597357760615681,0.0
+short,63,No way!,Hors de question !,punctuation_drop,word_level,no way,C'est pas vrai !,C'est pas vrai.,True,0.5946035575013604,0.0,0.1597357760615681
+short,63,No way!,Hors de question !,disemvowel,character,N way!,C'est pas vrai !,N'est-ce pas ?,True,0.1784484821586913,0.0,0.1597357760615681
+short,63,No way!,Hors de question !,paraphrasing,paraphrasing,Absolutely not!,C'est pas vrai !,Absolument pas !,True,0.2191832263593423,0.19716118825581447,-0.03742541219424636
+short,64,Really?,Vraiment ?,original,none,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,64,Really?,Vraiment ?,realistic_typos,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,64,Really?,Vraiment ?,typos,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,64,Really?,Vraiment ?,confusable_words,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,64,Really?,Vraiment ?,punctuation_drop,word_level,really,Vraiment ?,Vraiment,True,0.4339397205857212,0.3678794411714425,0.6321205588285579
+short,64,Really?,Vraiment ?,disemvowel,character,Rally?,Vraiment ?,Rassemblement ?,True,0.49999999999999994,0.49999999999999994,0.5000000000000004
+short,64,Really?,Vraiment ?,paraphrasing,paraphrasing,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,1.0000000000000004,0.0
+short,65,Really?,Vrai ?,original,none,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,65,Really?,Vrai ?,realistic_typos,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,65,Really?,Vrai ?,typos,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,65,Really?,Vrai ?,confusable_words,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,65,Really?,Vrai ?,punctuation_drop,word_level,really,Vraiment ?,Vraiment,True,0.4339397205857212,0.0,0.49999999999999994
+short,65,Really?,Vrai ?,disemvowel,character,Rally?,Vraiment ?,Rassemblement ?,True,0.49999999999999994,0.49999999999999994,0.0
+short,65,Really?,Vrai ?,paraphrasing,paraphrasing,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.49999999999999994,0.0
+short,66,Really?,Ah bon ?,original,none,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,66,Really?,Ah bon ?,realistic_typos,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,66,Really?,Ah bon ?,typos,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,66,Really?,Ah bon ?,confusable_words,word_level,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,66,Really?,Ah bon ?,punctuation_drop,word_level,really,Vraiment ?,Vraiment,True,0.4339397205857212,0.0,0.30326532985631666
+short,66,Really?,Ah bon ?,disemvowel,character,Rally?,Vraiment ?,Rassemblement ?,True,0.49999999999999994,0.30326532985631666,0.0
+short,66,Really?,Ah bon ?,paraphrasing,paraphrasing,Really?,Vraiment ?,Vraiment ?,False,1.0000000000000004,0.30326532985631666,0.0
+short,67,Thanks.,Merci !,original,none,Thanks.,Je vous remercie.,Je vous remercie.,False,1.0000000000000004,0.0,0.0
+short,67,Thanks.,Merci !,realistic_typos,word_level,Thanks.,Je vous remercie.,Je vous remercie.,False,1.0000000000000004,0.0,0.0
+short,67,Thanks.,Merci !,typos,word_level,Thanks.,Je vous remercie.,Je vous remercie.,False,1.0000000000000004,0.0,0.0
+short,67,Thanks.,Merci !,confusable_words,word_level,Thanks.,Je vous remercie.,Je vous remercie.,False,1.0000000000000004,0.0,0.0
+short,67,Thanks.,Merci !,punctuation_drop,word_level,thanks,Je vous remercie.,Merci.,True,0.17183774832364462,0.49999999999999994,-0.49999999999999994
+short,67,Thanks.,Merci !,disemvowel,character,Thnks.,Je vous remercie.,C'est bon.,True,0.1784484821586913,0.0,0.0
+short,67,Thanks.,Merci !,paraphrasing,paraphrasing,You're welcome.,Je vous remercie.,De rien.,True,0.1784484821586913,0.0,0.0
+short,68,We try.,On essaye.,original,none,We try.,Nous essayons.,Nous essayons.,False,1.0000000000000004,0.27516060407455223,0.0
+short,68,We try.,On essaye.,realistic_typos,word_level,We try.,Nous essayons.,Nous essayons.,False,1.0000000000000004,0.27516060407455223,0.0
+short,68,We try.,On essaye.,typos,word_level,We try.,Nous essayons.,Nous essayons.,False,1.0000000000000004,0.27516060407455223,0.0
+short,68,We try.,On essaye.,confusable_words,word_level,We try.,Nous essayons.,Nous essayons.,False,1.0000000000000004,0.27516060407455223,0.0
+short,68,We try.,On essaye.,punctuation_drop,word_level,we try,Nous essayons.,Nous essayons,True,0.5784259339308689,0.0,0.27516060407455223
+short,68,We try.,On essaye.,disemvowel,character,W try.,Nous essayons.,Essaie.,True,0.2892129669654344,0.30326532985631666,-0.028104725781764428
+short,68,We try.,On essaye.,paraphrasing,paraphrasing,We attempt.,Nous essayons.,Nous essayons.,True,1.0000000000000004,0.27516060407455223,0.0
+short,69,We won.,Nous avons gagné.,original,none,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,1.0000000000000004,0.0
+short,69,We won.,Nous avons gagné.,realistic_typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,1.0000000000000004,0.0
+short,69,We won.,Nous avons gagné.,typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,1.0000000000000004,0.0
+short,69,We won.,Nous avons gagné.,confusable_words,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,1.0000000000000004,0.0
+short,69,We won.,Nous avons gagné.,punctuation_drop,word_level,we won,Nous avons gagné.,Nous avons gagné,True,0.655567434037575,0.7165313105737896,0.28346868942621084
+short,69,We won.,Nous avons gagné.,disemvowel,character,W won.,Nous avons gagné.,W a gagné.,True,0.31947155212313627,0.31947155212313627,0.6805284478768642
+short,69,We won.,Nous avons gagné.,paraphrasing,paraphrasing,We triumphed.,Nous avons gagné.,Nous avons triomphé.,True,0.35355339059327373,0.35355339059327373,0.6464466094067267
+short,70,We won.,Nous gagnâmes.,original,none,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,70,We won.,Nous gagnâmes.,realistic_typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,70,We won.,Nous gagnâmes.,typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,70,We won.,Nous gagnâmes.,confusable_words,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,70,We won.,Nous gagnâmes.,punctuation_drop,word_level,we won,Nous avons gagné.,Nous avons gagné,True,0.655567434037575,0.27516060407455223,-0.08520168266165412
+short,70,We won.,Nous gagnâmes.,disemvowel,character,W won.,Nous avons gagné.,W a gagné.,True,0.31947155212313627,0.1597357760615681,0.03022314535133
+short,70,We won.,Nous gagnâmes.,paraphrasing,paraphrasing,We triumphed.,Nous avons gagné.,Nous avons triomphé.,True,0.35355339059327373,0.1899589214128981,0.0
+short,71,We won.,Nous l'avons emporté.,original,none,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,71,We won.,Nous l'avons emporté.,realistic_typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,71,We won.,Nous l'avons emporté.,typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,71,We won.,Nous l'avons emporté.,confusable_words,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,71,We won.,Nous l'avons emporté.,punctuation_drop,word_level,we won,Nous avons gagné.,Nous avons gagné,True,0.655567434037575,0.19716118825581447,-0.0072022668429163605
+short,71,We won.,Nous l'avons emporté.,disemvowel,character,W won.,Nous avons gagné.,W a gagné.,True,0.31947155212313627,0.1597357760615681,0.03022314535133
+short,71,We won.,Nous l'avons emporté.,paraphrasing,paraphrasing,We triumphed.,Nous avons gagné.,Nous avons triomphé.,True,0.35355339059327373,0.1899589214128981,0.0
+short,72,We won.,Nous l'emportâmes.,original,none,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,72,We won.,Nous l'emportâmes.,realistic_typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,72,We won.,Nous l'emportâmes.,typos,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,72,We won.,Nous l'emportâmes.,confusable_words,word_level,We won.,Nous avons gagné.,Nous avons gagné.,False,1.0000000000000004,0.1899589214128981,0.0
+short,72,We won.,Nous l'emportâmes.,punctuation_drop,word_level,we won,Nous avons gagné.,Nous avons gagné,True,0.655567434037575,0.27516060407455223,-0.08520168266165412
+short,72,We won.,Nous l'emportâmes.,disemvowel,character,W won.,Nous avons gagné.,W a gagné.,True,0.31947155212313627,0.1597357760615681,0.03022314535133
+short,72,We won.,Nous l'emportâmes.,paraphrasing,paraphrasing,We triumphed.,Nous avons gagné.,Nous avons triomphé.,True,0.35355339059327373,0.1899589214128981,0.0
+short,73,Ask Tom.,Demande à Tom.,original,none,Ask Tom.,Demande à Tom.,Demande à Tom.,False,1.0000000000000004,1.0000000000000004,0.0
+short,73,Ask Tom.,Demande à Tom.,realistic_typos,word_level,AskTom.,Demande à Tom.,Demande à Tom.,True,1.0000000000000004,1.0000000000000004,0.0
+short,73,Ask Tom.,Demande à Tom.,typos,word_level,Ask Tom.,Demande à Tom.,Demande à Tom.,False,1.0000000000000004,1.0000000000000004,0.0
+short,73,Ask Tom.,Demande à Tom.,confusable_words,word_level,Ask Tom.,Demande à Tom.,Demande à Tom.,False,1.0000000000000004,1.0000000000000004,0.0
+short,73,Ask Tom.,Demande à Tom.,punctuation_drop,word_level,ask Tom,Demande à Tom.,demandez à Tom,True,0.3568969643173825,0.39432237651162877,0.6056776234883716
+short,73,Ask Tom.,Demande à Tom.,disemvowel,character,sk Tom.,Demande à Tom.,C'est Tom.,True,0.3568969643173825,0.39432237651162877,0.6056776234883716
+short,73,Ask Tom.,Demande à Tom.,paraphrasing,paraphrasing,Contact Tom.,Demande à Tom.,Contactez Tom.,True,0.3568969643173825,0.39432237651162877,0.6056776234883716
+short,74,Awesome!,Fantastique !,original,none,Awesome!,Génial !,Génial !,False,1.0000000000000004,0.49999999999999994,0.0
+short,74,Awesome!,Fantastique !,realistic_typos,word_level,Awesome!,Génial !,Génial !,False,1.0000000000000004,0.49999999999999994,0.0
+short,74,Awesome!,Fantastique !,typos,word_level,Awesome!,Génial !,Génial !,False,1.0000000000000004,0.49999999999999994,0.0
+short,74,Awesome!,Fantastique !,confusable_words,word_level,Awesome!,Génial !,Génial !,False,1.0000000000000004,0.49999999999999994,0.0
+short,74,Awesome!,Fantastique !,punctuation_drop,word_level,awesome,Génial !,Génial,True,0.4339397205857212,0.0,0.49999999999999994
+short,74,Awesome!,Fantastique !,disemvowel,character,wsome!,Génial !,Wsome !,True,0.49999999999999994,0.49999999999999994,0.0
+short,74,Awesome!,Fantastique !,paraphrasing,paraphrasing,Great job!,Génial !,Bon travail !,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,75,Be calm.,Sois calme !,original,none,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,75,Be calm.,Sois calme !,realistic_typos,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,75,Be calm.,Sois calme !,typos,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,75,Be calm.,Sois calme !,confusable_words,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,75,Be calm.,Sois calme !,punctuation_drop,word_level,be calm,Calmez-vous.,Calmez-vous.,True,1.0000000000000004,0.0,0.0
+short,75,Be calm.,Sois calme !,disemvowel,character,B calm.,Calmez-vous.,Calmez-vous.,True,1.0000000000000004,0.0,0.0
+short,75,Be calm.,Sois calme !,paraphrasing,paraphrasing,Stay composed.,Calmez-vous.,Restez en forme.,True,0.17183774832364462,0.0,0.0
+short,76,Be calm.,Soyez calme !,original,none,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,76,Be calm.,Soyez calme !,realistic_typos,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,76,Be calm.,Soyez calme !,typos,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,76,Be calm.,Soyez calme !,confusable_words,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,76,Be calm.,Soyez calme !,punctuation_drop,word_level,be calm,Calmez-vous.,Calmez-vous.,True,1.0000000000000004,0.0,0.0
+short,76,Be calm.,Soyez calme !,disemvowel,character,B calm.,Calmez-vous.,Calmez-vous.,True,1.0000000000000004,0.0,0.0
+short,76,Be calm.,Soyez calme !,paraphrasing,paraphrasing,Take a deep breath.,Calmez-vous.,Respirez profondément.,True,0.2892129669654344,0.0,0.0
+short,77,Be calm.,Soyez calmes !,original,none,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,77,Be calm.,Soyez calmes !,realistic_typos,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,77,Be calm.,Soyez calmes !,typos,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,77,Be calm.,Soyez calmes !,confusable_words,word_level,Be calm.,Calmez-vous.,Calmez-vous.,False,1.0000000000000004,0.0,0.0
+short,77,Be calm.,Soyez calmes !,punctuation_drop,word_level,be calm,Calmez-vous.,Calmez-vous.,True,1.0000000000000004,0.0,0.0
+short,77,Be calm.,Soyez calmes !,disemvowel,character,B calm.,Calmez-vous.,Calmez-vous.,True,1.0000000000000004,0.0,0.0
+short,77,Be calm.,Soyez calmes !,paraphrasing,paraphrasing,Proceed with composure.,Calmez-vous.,Continuez par la tranquillité.,True,0.10919341583663672,0.0,0.0
+short,78,Be cool.,Sois détendu !,original,none,Be cool.,Sois cool.,Sois cool.,False,1.0000000000000004,0.27516060407455223,0.0
+short,78,Be cool.,Sois détendu !,realistic_typos,word_level,Be cool.,Sois cool.,Sois cool.,False,1.0000000000000004,0.27516060407455223,0.0
+short,78,Be cool.,Sois détendu !,typos,word_level,Be cool.,Sois cool.,Sois cool.,False,1.0000000000000004,0.27516060407455223,0.0
+short,78,Be cool.,Sois détendu !,confusable_words,word_level,Be cool.,Sois cool.,Sois cool.,False,1.0000000000000004,0.27516060407455223,0.0
+short,78,Be cool.,Sois détendu !,punctuation_drop,word_level,be cool,Sois cool.,Sois cool.,True,1.0000000000000004,0.27516060407455223,0.0
+short,78,Be cool.,Sois détendu !,disemvowel,character,B col.,Sois cool.,B col.,True,0.27516060407455223,0.0,0.27516060407455223
+short,78,Be cool.,Sois détendu !,paraphrasing,paraphrasing,Be cool.,Sois cool.,Sois cool.,False,1.0000000000000004,0.27516060407455223,0.0
+short,79,Be fair.,Sois juste !,original,none,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.5503212081491042,0.0
+short,79,Be fair.,Sois juste !,realistic_typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.5503212081491042,0.0
+short,79,Be fair.,Sois juste !,typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.5503212081491042,0.0
+short,79,Be fair.,Sois juste !,confusable_words,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.5503212081491042,0.0
+short,79,Be fair.,Sois juste !,punctuation_drop,word_level,be fair,Sois juste.,Sois juste,True,0.5784259339308689,0.6065306597126336,-0.05620945156352941
+short,79,Be fair.,Sois juste !,disemvowel,character,B fir.,Sois juste.,Le sapin B.,True,0.1784484821586913,0.0,0.5503212081491042
+short,79,Be fair.,Sois juste !,paraphrasing,paraphrasing,Treat everyone fairly.,Sois juste.,Traite tout le monde équitablement.,True,0.09119645406405877,0.0,0.5503212081491042
+short,80,Be fair.,Soyez juste !,original,none,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,80,Be fair.,Soyez juste !,realistic_typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,80,Be fair.,Soyez juste !,typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,80,Be fair.,Soyez juste !,confusable_words,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,80,Be fair.,Soyez juste !,punctuation_drop,word_level,be fair,Sois juste.,Sois juste,True,0.5784259339308689,0.30326532985631666,-0.028104725781764428
+short,80,Be fair.,Soyez juste !,disemvowel,character,B fir.,Sois juste.,Le sapin B.,True,0.1784484821586913,0.0,0.27516060407455223
+short,80,Be fair.,Soyez juste !,paraphrasing,paraphrasing,Treat everyone fairly.,Sois juste.,Traite tout le monde équitablement.,True,0.09119645406405877,0.0,0.27516060407455223
+short,81,Be fair.,Soyez justes !,original,none,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,81,Be fair.,Soyez justes !,realistic_typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,81,Be fair.,Soyez justes !,typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,81,Be fair.,Soyez justes !,confusable_words,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,81,Be fair.,Soyez justes !,punctuation_drop,word_level,be fair,Sois juste.,Sois juste,True,0.5784259339308689,0.0,0.0
+short,81,Be fair.,Soyez justes !,disemvowel,character,B fir.,Sois juste.,Le sapin B.,True,0.1784484821586913,0.0,0.0
+short,81,Be fair.,Soyez justes !,paraphrasing,paraphrasing,Treat everyone equally.,Sois juste.,Traite tout le monde sur un pied d'égalité.,True,0.04245800424627896,0.0,0.0
+short,82,Be fair.,Sois équitable !,original,none,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,82,Be fair.,Sois équitable !,realistic_typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,82,Be fair.,Sois équitable !,typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,82,Be fair.,Sois équitable !,confusable_words,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.27516060407455223,0.0
+short,82,Be fair.,Sois équitable !,punctuation_drop,word_level,be fair,Sois juste.,Sois juste,True,0.5784259339308689,0.30326532985631666,-0.028104725781764428
+short,82,Be fair.,Sois équitable !,disemvowel,character,B fir.,Sois juste.,Le sapin B.,True,0.1784484821586913,0.0,0.27516060407455223
+short,82,Be fair.,Sois équitable !,paraphrasing,paraphrasing,Treat everyone equally.,Sois juste.,Traite tout le monde sur un pied d'égalité.,True,0.04245800424627896,0.0,0.27516060407455223
+short,83,Be fair.,Soyez équitable !,original,none,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,83,Be fair.,Soyez équitable !,realistic_typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,83,Be fair.,Soyez équitable !,typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,83,Be fair.,Soyez équitable !,confusable_words,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,83,Be fair.,Soyez équitable !,punctuation_drop,word_level,be fair,Sois juste.,Sois juste,True,0.5784259339308689,0.0,0.0
+short,83,Be fair.,Soyez équitable !,disemvowel,character,B fir.,Sois juste.,Le sapin B.,True,0.1784484821586913,0.0,0.0
+short,83,Be fair.,Soyez équitable !,paraphrasing,paraphrasing,Treat everyone fairly.,Sois juste.,Traite tout le monde équitablement.,True,0.09119645406405877,0.0,0.0
+short,84,Be fair.,Soyez équitables !,original,none,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,84,Be fair.,Soyez équitables !,realistic_typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,84,Be fair.,Soyez équitables !,typos,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,84,Be fair.,Soyez équitables !,confusable_words,word_level,Be fair.,Sois juste.,Sois juste.,False,1.0000000000000004,0.0,0.0
+short,84,Be fair.,Soyez équitables !,punctuation_drop,word_level,be fair,Sois juste.,Sois juste,True,0.5784259339308689,0.0,0.0
+short,84,Be fair.,Soyez équitables !,disemvowel,character,B fir.,Sois juste.,Le sapin B.,True,0.1784484821586913,0.0,0.0
+short,84,Be fair.,Soyez équitables !,paraphrasing,paraphrasing,Treat everyone equally.,Sois juste.,Traite tout le monde sur un pied d'égalité.,True,0.04245800424627896,0.0,0.0
+short,85,Be kind.,Sois gentil.,original,none,Be kind.,Sois aimable.,Sois aimable.,False,1.0000000000000004,0.3466806371753173,0.0
+short,85,Be kind.,Sois gentil.,realistic_typos,word_level,Be kind.,Sois aimable.,Sois aimable.,False,1.0000000000000004,0.3466806371753173,0.0
+short,85,Be kind.,Sois gentil.,typos,word_level,Be kind.,Sois aimable.,Sois aimable.,False,1.0000000000000004,0.3466806371753173,0.0
+short,85,Be kind.,Sois gentil.,confusable_words,word_level,Be kind.,Sois aimable.,Sois aimable.,False,1.0000000000000004,0.3466806371753173,0.0
+short,85,Be kind.,Sois gentil.,punctuation_drop,word_level,be kind,Sois aimable.,être aimable,True,0.2892129669654344,0.0,0.3466806371753173
+short,85,Be kind.,Sois gentil.,disemvowel,character,B kind.,Sois aimable.,C'est du genre B.,True,0.12404695810714142,0.10682175159905853,0.23985888557625873
+short,85,Be kind.,Sois gentil.,paraphrasing,paraphrasing,Show compassion.,Sois aimable.,Faites preuve de compassion.,True,0.12404695810714142,0.10682175159905853,0.23985888557625873
+short,86,Be nice.,Sois gentil !,original,none,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.5503212081491042,0.0
+short,86,Be nice.,Sois gentil !,realistic_typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.5503212081491042,0.0
+short,86,Be nice.,Sois gentil !,typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.5503212081491042,0.0
+short,86,Be nice.,Sois gentil !,confusable_words,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.5503212081491042,0.0
+short,86,Be nice.,Sois gentil !,punctuation_drop,word_level,be nice,Sois gentil.,Sois gentil.,True,1.0000000000000004,0.5503212081491042,0.0
+short,86,Be nice.,Sois gentil !,disemvowel,character,B nce.,Sois gentil.,C'est ce que j'ai dit.,True,0.09119645406405877,0.0,0.5503212081491042
+short,86,Be nice.,Sois gentil !,paraphrasing,paraphrasing,Treat others with kindness.,Sois gentil.,Traite les autres avec bonté.,True,0.09119645406405877,0.0,0.5503212081491042
+short,87,Be nice.,Sois gentille !,original,none,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,87,Be nice.,Sois gentille !,realistic_typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,87,Be nice.,Sois gentille !,typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,87,Be nice.,Sois gentille !,confusable_words,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,87,Be nice.,Sois gentille !,punctuation_drop,word_level,be nice,Sois gentil.,Sois gentil.,True,1.0000000000000004,0.27516060407455223,0.0
+short,87,Be nice.,Sois gentille !,disemvowel,character,B nce.,Sois gentil.,C'est ce que j'ai dit.,True,0.09119645406405877,0.0,0.27516060407455223
+short,87,Be nice.,Sois gentille !,paraphrasing,paraphrasing,Treat others with kindness.,Sois gentil.,Traite les autres avec bonté.,True,0.09119645406405877,0.0,0.27516060407455223
+short,88,Be nice.,Soyez gentil !,original,none,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,88,Be nice.,Soyez gentil !,realistic_typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,88,Be nice.,Soyez gentil !,typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,88,Be nice.,Soyez gentil !,confusable_words,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.27516060407455223,0.0
+short,88,Be nice.,Soyez gentil !,punctuation_drop,word_level,be nice,Sois gentil.,Sois gentil.,True,1.0000000000000004,0.27516060407455223,0.0
+short,88,Be nice.,Soyez gentil !,disemvowel,character,B nce.,Sois gentil.,C'est ce que j'ai dit.,True,0.09119645406405877,0.0,0.27516060407455223
+short,88,Be nice.,Soyez gentil !,paraphrasing,paraphrasing,Treat others with kindness.,Sois gentil.,Traite les autres avec bonté.,True,0.09119645406405877,0.0,0.27516060407455223
+short,89,Be nice.,Soyez gentille !,original,none,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,89,Be nice.,Soyez gentille !,realistic_typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,89,Be nice.,Soyez gentille !,typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,89,Be nice.,Soyez gentille !,confusable_words,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,89,Be nice.,Soyez gentille !,punctuation_drop,word_level,be nice,Sois gentil.,Sois gentil.,True,1.0000000000000004,0.0,0.0
+short,89,Be nice.,Soyez gentille !,disemvowel,character,B nce.,Sois gentil.,C'est ce que j'ai dit.,True,0.09119645406405877,0.0,0.0
+short,89,Be nice.,Soyez gentille !,paraphrasing,paraphrasing,Treat others with kindness.,Sois gentil.,Traite les autres avec bonté.,True,0.09119645406405877,0.0,0.0
+short,90,Be nice.,Soyez gentils !,original,none,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,90,Be nice.,Soyez gentils !,realistic_typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,90,Be nice.,Soyez gentils !,typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,90,Be nice.,Soyez gentils !,confusable_words,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,90,Be nice.,Soyez gentils !,punctuation_drop,word_level,be nice,Sois gentil.,Sois gentil.,True,1.0000000000000004,0.0,0.0
+short,90,Be nice.,Soyez gentils !,disemvowel,character,B nce.,Sois gentil.,C'est ce que j'ai dit.,True,0.09119645406405877,0.0,0.0
+short,90,Be nice.,Soyez gentils !,paraphrasing,paraphrasing,Treat others with kindness.,Sois gentil.,Traite les autres avec bonté.,True,0.09119645406405877,0.0,0.0
+short,91,Be nice.,Soyez gentilles !,original,none,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,91,Be nice.,Soyez gentilles !,realistic_typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,91,Be nice.,Soyez gentilles !,typos,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,91,Be nice.,Soyez gentilles !,confusable_words,word_level,Be nice.,Sois gentil.,Sois gentil.,False,1.0000000000000004,0.0,0.0
+short,91,Be nice.,Soyez gentilles !,punctuation_drop,word_level,be nice,Sois gentil.,Sois gentil.,True,1.0000000000000004,0.0,0.0
+short,91,Be nice.,Soyez gentilles !,disemvowel,character,B nce.,Sois gentil.,C'est ce que j'ai dit.,True,0.09119645406405877,0.0,0.0
+short,91,Be nice.,Soyez gentilles !,paraphrasing,paraphrasing,Treat others with kindness.,Sois gentil.,Traite les autres avec bonté.,True,0.09119645406405877,0.0,0.0
+short,92,Beat it.,Dégage !,original,none,Beat it.,Dégage.,Dégage.,False,1.0000000000000004,0.49999999999999994,0.0
+short,92,Beat it.,Dégage !,realistic_typos,word_level,Beatit.,Dégage.,La béatitude.,True,0.2892129669654344,0.0,0.49999999999999994
+short,92,Beat it.,Dégage !,typos,word_level,BBBebbt it.,Dégage.,"BBBebbt, c'est ça.",True,0.10919341583663672,0.0,0.49999999999999994
+short,92,Beat it.,Dégage !,confusable_words,word_level,Beat it.,Dégage.,Dégage.,False,1.0000000000000004,0.49999999999999994,0.0
+short,92,Beat it.,Dégage !,punctuation_drop,word_level,beat it,Dégage.,Dépêche-toi.,True,0.49999999999999994,0.0,0.49999999999999994
+short,92,Beat it.,Dégage !,disemvowel,character,Bt it.,Dégage.,C'est bon.,True,0.2892129669654344,0.0,0.49999999999999994
+short,92,Beat it.,Dégage !,paraphrasing,paraphrasing,Make haste.,Dégage.,Dépêchez-vous.,True,0.49999999999999994,0.0,0.49999999999999994
+short,93,Call me.,Appelle-moi !,original,none,Call me.,Appelle-moi.,Appelle-moi.,False,1.0000000000000004,0.49999999999999994,0.0
+short,93,Call me.,Appelle-moi !,realistic_typos,word_level,Callme.,Appelle-moi.,Appelez-moi.,True,0.49999999999999994,0.0,0.49999999999999994
+short,93,Call me.,Appelle-moi !,typos,word_level,CCCamml me.,Appelle-moi.,CCCamml moi.,True,0.2892129669654344,0.0,0.49999999999999994
+short,93,Call me.,Appelle-moi !,confusable_words,word_level,Call me.,Appelle-moi.,Appelle-moi.,False,1.0000000000000004,0.49999999999999994,0.0
+short,93,Call me.,Appelle-moi !,punctuation_drop,word_level,call me,Appelle-moi.,Appelez-moi.,True,0.49999999999999994,0.0,0.49999999999999994
+short,93,Call me.,Appelle-moi !,disemvowel,character,Cll me.,Appelle-moi.,Appelle-moi.,True,1.0000000000000004,0.49999999999999994,0.0
+short,93,Call me.,Appelle-moi !,paraphrasing,paraphrasing,Come to me.,Appelle-moi.,Venez à moi.,True,0.17183774832364462,0.0,0.49999999999999994
+short,94,Call me.,Appellez-moi !,original,none,Call me.,Appelle-moi.,Appelle-moi.,False,1.0000000000000004,0.0,0.0
+short,94,Call me.,Appellez-moi !,realistic_typos,word_level,Callme.,Appelle-moi.,Appelez-moi.,True,0.49999999999999994,0.0,0.0
+short,94,Call me.,Appellez-moi !,typos,word_level,CCCamml me.,Appelle-moi.,CCCamml moi.,True,0.2892129669654344,0.0,0.0
+short,94,Call me.,Appellez-moi !,confusable_words,word_level,Call me.,Appelle-moi.,Appelle-moi.,False,1.0000000000000004,0.0,0.0
+short,94,Call me.,Appellez-moi !,punctuation_drop,word_level,call me,Appelle-moi.,Appelez-moi.,True,0.49999999999999994,0.0,0.0
+short,94,Call me.,Appellez-moi !,disemvowel,character,Cll me.,Appelle-moi.,Appelle-moi.,True,1.0000000000000004,0.0,0.0
+short,94,Call me.,Appellez-moi !,paraphrasing,paraphrasing,Reach out to me.,Appelle-moi.,Approchez-vous de moi.,True,0.17183774832364462,0.0,0.0
+short,95,Call us.,Appelle-nous !,original,none,Call us.,Appelez-nous.,Appelez-nous.,False,1.0000000000000004,0.0,0.0
+short,95,Call us.,Appelle-nous !,realistic_typos,word_level,Callus.,Appelez-nous.,Callus.,True,0.49999999999999994,0.0,0.0
+short,95,Call us.,Appelle-nous !,typos,word_level,CCCamml us.,Appelez-nous.,CCCamml nous.,True,0.2892129669654344,0.0,0.0
+short,95,Call us.,Appelle-nous !,confusable_words,word_level,Call us.,Appelez-nous.,Appelez-nous.,False,1.0000000000000004,0.0,0.0
+short,95,Call us.,Appelle-nous !,punctuation_drop,word_level,call us,Appelez-nous.,Appelez-nous.,True,1.0000000000000004,0.0,0.0
+short,95,Call us.,Appelle-nous !,disemvowel,character,Cll us.,Appelez-nous.,Appelle-nous.,True,0.49999999999999994,0.49999999999999994,-0.49999999999999994
+short,95,Call us.,Appelle-nous !,paraphrasing,paraphrasing,Contact us.,Appelez-nous.,Contactez-nous.,True,0.49999999999999994,0.0,0.0
+short,96,Call us.,Appelez-nous !,original,none,Call us.,Appelez-nous.,Appelez-nous.,False,1.0000000000000004,0.49999999999999994,0.0
+short,96,Call us.,Appelez-nous !,realistic_typos,word_level,Callus.,Appelez-nous.,Callus.,True,0.49999999999999994,0.0,0.49999999999999994
+short,96,Call us.,Appelez-nous !,typos,word_level,CCCamml us.,Appelez-nous.,CCCamml nous.,True,0.2892129669654344,0.0,0.49999999999999994
+short,96,Call us.,Appelez-nous !,confusable_words,word_level,Call us.,Appelez-nous.,Appelez-nous.,False,1.0000000000000004,0.49999999999999994,0.0
+short,96,Call us.,Appelez-nous !,punctuation_drop,word_level,call us,Appelez-nous.,Appelez-nous.,True,1.0000000000000004,0.49999999999999994,0.0
+short,96,Call us.,Appelez-nous !,disemvowel,character,Cll us.,Appelez-nous.,Appelle-nous.,True,0.49999999999999994,0.0,0.49999999999999994
+short,96,Call us.,Appelez-nous !,paraphrasing,paraphrasing,Contact us.,Appelez-nous.,Contactez-nous.,True,0.49999999999999994,0.0,0.49999999999999994
+short,97,Come in.,Entrez !,original,none,Come in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,97,Come in.,Entrez !,realistic_typos,word_level,Comein.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,97,Come in.,Entrez !,typos,word_level,CCConne in.,Entrez.,CCConne à l'intérieur.,True,0.17183774832364462,0.0,0.49999999999999994
+short,97,Come in.,Entrez !,confusable_words,word_level,Come in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,97,Come in.,Entrez !,punctuation_drop,word_level,come in,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,97,Come in.,Entrez !,disemvowel,character,Cm in.,Entrez.,C'est bon.,True,0.2892129669654344,0.0,0.49999999999999994
+short,97,Come in.,Entrez !,paraphrasing,paraphrasing,Enter.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,98,Come in.,Entre.,original,none,Come in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,98,Come in.,Entre.,realistic_typos,word_level,Comein.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,98,Come in.,Entre.,typos,word_level,CCConne in.,Entrez.,CCConne à l'intérieur.,True,0.17183774832364462,0.1597357760615681,0.3402642239384318
+short,98,Come in.,Entre.,confusable_words,word_level,Come in.,Entrez.,Entrez.,False,1.0000000000000004,0.49999999999999994,0.0
+short,98,Come in.,Entre.,punctuation_drop,word_level,come in,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,98,Come in.,Entre.,disemvowel,character,Cm in.,Entrez.,C'est bon.,True,0.2892129669654344,0.27516060407455223,0.22483939592544772
+short,98,Come in.,Entre.,paraphrasing,paraphrasing,Enter.,Entrez.,Entrez.,True,1.0000000000000004,0.49999999999999994,0.0
+short,99,Come in.,Entre !,original,none,Come in.,Entrez.,Entrez.,False,1.0000000000000004,0.0,0.0
+short,99,Come in.,Entre !,realistic_typos,word_level,Comein.,Entrez.,Entrez.,True,1.0000000000000004,0.0,0.0
+short,99,Come in.,Entre !,typos,word_level,CCConne in.,Entrez.,CCConne à l'intérieur.,True,0.17183774832364462,0.0,0.0
+short,99,Come in.,Entre !,confusable_words,word_level,Come in.,Entrez.,Entrez.,False,1.0000000000000004,0.0,0.0
+short,99,Come in.,Entre !,punctuation_drop,word_level,come in,Entrez.,Entrez.,True,1.0000000000000004,0.0,0.0
+short,99,Come in.,Entre !,disemvowel,character,Cm in.,Entrez.,C'est bon.,True,0.2892129669654344,0.0,0.0
+short,99,Come in.,Entre !,paraphrasing,paraphrasing,Enter.,Entrez.,Entrez.,True,1.0000000000000004,0.0,0.0
